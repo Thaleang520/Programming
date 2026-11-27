@@ -92385,11 +92385,988 @@ public class Main {
 					</div>
 				</div>
             </div>
+            <!--Unit 29F-->
+            <div class="book-page" id="page-java-unit2-1">
+                <div class="stage">
+                    <div class="unit-header">
+                        <span class="page-right">29</span>
+                        <div class="corner tl"></div>
+                        <div class="corner br"></div>
+                        <div class="screentone"></div>
+                        <div class="unit-badge">UNIT 29</div>
+                        <div class="unit-chevrons">
+                        <svg width="18" height="26" viewBox="0 0 18 26"><path d="M0 0 L14 13 L0 26 Z" fill="url(#chev1)"/><defs><linearGradient id="chev1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff6b6b"/><stop offset="100%" stop-color="#c40000"/></linearGradient></defs></svg>
+                        <svg width="18" height="26" viewBox="0 0 18 26"><path d="M0 0 L14 13 L0 26 Z" fill="url(#chev2)"/><defs><linearGradient id="chev2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4c14f"/><stop offset="100%" stop-color="#c47c00"/></linearGradient></defs></svg>
+                        </div>
+                        <div class="unit-title">util.HashSet</div>
+                        <div class="speed-lines"></div>
+                    </div>
+                </div>
+                <div class="section-h">1 HashSet</div>
+
+                <div class="subsection-h">1.1 new HashSet&lt;&gt;()</div>
+                <div class="khmer-line">បង្កើត HashSet ទទេ ដែលមាន capacity ដើម 16 និង load factor 0.75។ ត្រូវ import java.util.*។ HashSet មិនអនុញ្ញាតឱ្យមានតម្លៃស្ទួន ហើយមិនធានាលំដាប់នៃ element ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new HashSet&lt;&gt;();  // empty (capacity 16, load factor 0.75)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;();
+        set.add(3);
+        set.add(1);
+        set.add(3);
+        System.out.println(set.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">2</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">1.2 new HashSet&lt;&gt;(initialCapacity)</div>
+                <div class="khmer-line">បង្កើត HashSet ទទេ ជាមួយ initialCapacity ដែលកំណត់ខ្លួនឯង។ ប្រើពេលដឹងចំនួន element ប្រហែលជាមុន ដើម្បីកាត់បន្ថយការ resize។ បោះ IllegalArgumentException បើតម្លៃជាអវិជ្ជមាន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new HashSet&lt;&gt;(int initialCapacity);  // given capacity</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(100);
+        set.add(10);
+        set.add(20);
+        set.add(10);
+        System.out.println(set.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">2</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">1.3 new HashSet&lt;&gt;(initialCapacity, loadFactor)</div>
+                <div class="khmer-line">បង្កើត HashSet ទទេ ជាមួយ initialCapacity និង loadFactor (ប្រភេទ float)។ loadFactor ជាកម្រិតពេញ ដែលពេលដល់ហើយ set នឹងពង្រីកខ្លួន (rehash)។ តម្លៃតូចប្រើ memory ច្រើនជាង តែស្វែងរកលឿនជាង។ បោះ IllegalArgumentException បើ capacity អវិជ្ជមាន ឬ loadFactor មិនមែនជាចំនួនវិជ្ជមាន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new HashSet&lt;&gt;(int initialCapacity, float loadFactor);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(16, 0.5f);
+        set.add(5);
+        set.add(6);
+        set.add(5);
+        System.out.println(set.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">2</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">1.4 new HashSet&lt;&gt;(collection)</div>
+                <div class="khmer-line">បង្កើត HashSet ពី Collection ដែលមានស្រាប់ (ដូចជា List) ដោយ copy element ទាំងអស់ ហើយលុបតម្លៃស្ទួនចោលដោយស្វ័យប្រវត្តិ។ បោះ NullPointerException បើ collection ជា null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new HashSet&lt;&gt;(Collection c);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        List&lt;Integer&gt; list = Arrays.asList(1, 2, 2, 3, 3, 3);
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(list);
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[1, 2, 3]</div>
+                    </div>
+                </div>
+                <div class="section-h">2 HashSet Add</div>
+
+                <div class="subsection-h">2.1 set.add()</div>
+                <div class="khmer-line">បន្ថែម element មួយចូលក្នុង set។ ត្រឡប់ true បើបន្ថែមបាន ហើយ false បើតម្លៃនោះមានរួចហើយ (set មិនផ្លាស់ប្តូរ)។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.add(e);  // true if added, false if already present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;();
+        boolean a = set.add(5);
+        boolean b = set.add(5);
+        System.out.println(a + " " + b);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">2.2 set.addAll()</div>
+                <div class="khmer-line">បន្ថែម element ទាំងអស់ពី collection ផ្សេងចូលក្នុង set (union)។ ត្រឡប់ true បើ set ផ្លាស់ប្តូរ (មាន element ថ្មីយ៉ាងហោចណាស់មួយ) ហើយ false បើគ្មានអ្វីថ្មី។ តម្លៃស្ទួនត្រូវបានរំលង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.addAll(collection);  // true if the set changed (union)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        List&lt;Integer&gt; other = Arrays.asList(3, 4, 5);
+        boolean changed = set.addAll(other);
+        System.out.println(changed);
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[1, 2, 3, 4, 5]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">3 HashSet Check</div>
+
+                <div class="subsection-h">3.1 set.contains()</div>
+                <div class="khmer-line">ពិនិត្យថា set មាន element ដែលផ្តល់ឱ្យឬអត់។ ត្រឡប់ true បើមាន ហើយ false បើគ្មាន។ ការស្វែងរកលឿនខ្លាំង (ជាមធ្យម O(1)) ដោយសារប្រើ hash។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.contains(o);  // true if present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        System.out.println(set.contains(2) + " " + set.contains(9));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.2 set.containsAll()</div>
+                <div class="khmer-line">ពិនិត្យថា set មាន element ទាំងអស់នៃ collection ផ្សេងឬអត់ (subset check)។ ត្រឡប់ true លុះត្រាតែ element ទាំងអស់មានក្នុង set។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.containsAll(collection);  // true if all present (subset check)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4));
+        System.out.println(set.containsAll(Arrays.asList(1, 2)));
+        System.out.println(set.containsAll(Arrays.asList(1, 9)));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.3 set.isEmpty()</div>
+                <div class="khmer-line">ពិនិត្យថា set ទទេឬអត់។ ត្រឡប់ true បើគ្មាន element ហើយ false បើមានយ៉ាងហោចណាស់មួយ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.isEmpty();  // true if no elements</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;();
+        System.out.println(set.isEmpty());
+        set.add(1);
+        System.out.println(set.isEmpty());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.4 set.size()</div>
+                <div class="khmer-line">ត្រឡប់ចំនួន element ក្នុង set ជា int។ តម្លៃស្ទួនមិនត្រូវបានរាប់ទេ ព្រោះ set រក្សាតែតម្លៃមិនស្ទួន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">int n = set.size();  // number of elements</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;();
+        set.add(7);
+        set.add(8);
+        set.add(7);
+        set.add(9);
+        int n = set.size();
+        System.out.println(n);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.5 set.equals()</div>
+                <div class="khmer-line">ប្រៀបធៀប set ជាមួយ object ផ្សេង។ ត្រឡប់ true បើ object នោះក៏ជា Set ដែរ មានទំហំដូចគ្នា ហើយមាន element ដូចគ្នាទាំងអស់ (លំដាប់មិនសំខាន់)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.equals(obj);  // same elements (order ignored)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; a = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        HashSet&lt;Integer&gt; b = new HashSet&lt;&gt;(Arrays.asList(3, 2, 1));
+        HashSet&lt;Integer&gt; c = new HashSet&lt;&gt;(Arrays.asList(1, 2));
+        System.out.println(a.equals(b));
+        System.out.println(a.equals(c));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.6 set.hashCode()</div>
+                <div class="khmer-line">ត្រឡប់ hash code នៃ set ជា int ដែលស្មើនឹងផលបូកនៃ hashCode របស់ element ទាំងអស់។ set ពីរដែល equals គ្នា នឹងមាន hashCode ដូចគ្នា។ សម្រាប់ Integer hashCode គឺតម្លៃខ្លួនឯង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">int h = set.hashCode();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        int h = set.hashCode();
+        System.out.println(h);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">6</div>
+                    </div>
+                </div>
 
 
 
 
-            <!--Unit 30-->
+                <div class="section-h">4 HashSet Remove</div>
+                <div class="subsection-h">4.1 set.remove()</div>
+                <div class="khmer-line">លុប element ដែលផ្តល់ឱ្យចេញពី set។ ត្រឡប់ true បើវាមានក្នុង set ហើយត្រូវបានលុប ឬ false បើគ្មាន (set មិនផ្លាស់ប្តូរ)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.remove(o);  // true if it was present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        System.out.println(set.remove(2));
+        System.out.println(set.remove(9));
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false<br>[1, 3]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.2 set.removeAll()</div>
+                <div class="khmer-line">លុប element ទាំងអស់ក្នុង set ដែលមានក្នុង collection ផ្សេងដែរ (difference: set នេះ ដកនឹង collection នោះ)។ ត្រឡប់ true បើ set ផ្លាស់ប្តូរ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.removeAll(collection);  // difference (this minus other)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+        List&lt;Integer&gt; other = Arrays.asList(4, 5, 6);
+        boolean changed = set.removeAll(other);
+        System.out.println(changed);
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[1, 2, 3]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.3 set.retainAll()</div>
+                <div class="khmer-line">រក្សាទុកតែ element ណាដែលមានក្នុង collection ផ្សេងដែរ ហើយលុបអ្វីផ្សេងទៀតចោល (intersection)។ ត្រឡប់ true បើ set ផ្លាស់ប្តូរ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.retainAll(collection);  // intersection (keep only those in other)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+        List&lt;Integer&gt; other = Arrays.asList(4, 5, 6);
+        boolean changed = set.retainAll(other);
+        System.out.println(changed);
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[4, 5]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.4 set.removeIf()</div>
+                <div class="khmer-line">លុប element ទាំងអស់ដែលត្រូវតាមលក្ខខណ្ឌ (Predicate ជា lambda)។ ត្រឡប់ true បើមាន element ត្រូវបានលុបយ៉ាងហោចណាស់មួយ។ មានតាំងពី Java 8។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.removeIf(predicate);  // remove all matching a condition</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5, 6));
+        set.removeIf(n -&gt; n % 2 == 0);
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[1, 3, 5]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.5 set.clear()</div>
+                <div class="khmer-line">លុប element ទាំងអស់ចេញពី set ធ្វើឱ្យវាទទេ។ មិនត្រឡប់តម្លៃអ្វីទេ (void) ហើយ set នៅតែអាចប្រើបន្តបាន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.clear();  // remove everything</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        set.clear();
+        System.out.println(set.size());
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">0<br>[]</div>
+                    </div>
+                </div>
+                <div class="section-h">5 HashSet Iterate</div>
+
+                <div class="subsection-h">5.1 for (String s : set)</div>
+                <div class="khmer-line">for-each loop ដើម្បីដើរតាម element ម្តងមួយៗក្នុង set។ សាមញ្ញជាងគេ តែមិនអាចលុប element ពេលកំពុងដើរបានទេ (បើលុបដោយ set.remove() នឹងបោះ ConcurrentModificationException)។ លំដាប់ដែលដើរមិនធានាទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">for (String s : set) { }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        for (String s : set) {
+            System.out.println(s);
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>B<br>C</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.2 set.forEach()</div>
+                <div class="khmer-line">ដើរតាម element ទាំងអស់ ហើយអនុវត្ត Consumer (lambda ឬ method reference) លើម្នាក់ៗ។ មានតាំងពី Java 8។ ឧទាហរណ៍ System.out::println គឺ method reference សម្រាប់បោះពុម្ពម្នាក់ៗ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.forEach(consumer);  // set.forEach(System.out::println)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        set.forEach(System.out::println);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>B<br>C</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.3 set.iterator()</div>
+                <div class="khmer-line">ត្រឡប់ Iterator សម្រាប់ដើរតាម set ដោយប្រើ hasNext() និង next()។ ជាវិធីតែមួយគត់ដែលអាចលុប element ពេលកំពុងដើរដោយសុវត្ថិភាព តាមរយៈ it.remove() (ត្រូវហៅ next() មុនសិន)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Iterator&lt;String&gt; it = set.iterator();  // Iterator (supports remove())</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Iterator&lt;String&gt; it = set.iterator();
+        while (it.hasNext()) {
+            if (it.next().equals("B")) {
+                it.remove();
+            }
+        }
+        System.out.println(set);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.4 set.spliterator()</div>
+                <div class="khmer-line">ត្រឡប់ Spliterator ដែលជា iterator កម្រិតខ្ពស់ អាចចែក element ទៅឱ្យ thread ច្រើនដំណើរការស្របគ្នា (stream ប្រើវាខាងក្រោយ)។ estimateSize() ប្រាប់ចំនួន element ប៉ាន់ស្មាន ហើយ forEachRemaining() ដើរតាមដែលនៅសល់។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Spliterator&lt;String&gt; sp = set.spliterator();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Spliterator&lt;String&gt; sp = set.spliterator();
+        System.out.println(sp.estimateSize());
+        sp.forEachRemaining(System.out::println);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>A<br>B<br>C</div>
+                    </div>
+                </div>
+
+                <div class="section-h">6 HashSet Convert</div>
+
+                <div class="subsection-h">6.1 set.toArray()</div>
+                <div class="khmer-line">បំប្លែង set ទៅជា array ប្រភេទ Object[]។ ប្រភេទជា Object[] ដូច្នេះបើចង់បាន String[] ត្រូវប្រើ toArray(new String[0]) ឬ toArray(String[]::new) វិញ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Object[] arr = set.toArray();  // Object[]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Object[] arr = set.toArray();
+        System.out.println(Arrays.toString(arr));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.2 set.toArray(new String[0])</div>
+                <div class="khmer-line">បំប្លែង set ទៅជា array ដែលមានប្រភេទកំណត់ (String[])។ ការបញ្ជូន new String[0] ប្រាប់ប្រភេទ ហើយ Java នឹងបង្កើត array ទំហំត្រឹមត្រូវឱ្យដោយស្វ័យប្រវត្តិ។ ជាទម្រង់ដែលប្រើច្រើនបំផុត។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String[] arr = set.toArray(new String[0]);  // String[]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String[] arr = set.toArray(new String[0]);
+        System.out.println(Arrays.toString(arr));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.3 set.toArray(String[]::new)</div>
+                <div class="khmer-line">ដូច toArray(new String[0]) ដែរ តែប្រើ method reference String[]::new ជា generator សម្រាប់បង្កើត array។ មានតាំងពី Java 11។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String[] arr = set.toArray(String[]::new);  // String[] (Java 11+)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String[] arr = set.toArray(String[]::new);
+        System.out.println(Arrays.toString(arr));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.4 set.stream()</div>
+                <div class="khmer-line">ត្រឡប់ Stream សម្រាប់ដំណើរការ element ជាខ្សែសង្វាក់ (filter, map, collect ...)។ មានតាំងពី Java 8។ បើចង់ទុកក្នុងអថេរ ត្រូវ import java.util.stream.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Stream&lt;String&gt; st = set.stream();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        set.stream()
+           .filter(s -&gt; !s.equals("B"))
+           .forEach(System.out::println);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>C</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.5 set.parallelStream()</div>
+                <div class="khmer-line">ដូច stream() ដែរ តែដំណើរការស្របគ្នាលើ thread ច្រើន ដែលអាចលឿនជាងសម្រាប់ទិន្នន័យធំ។ លំដាប់នៃ forEach មិនធានាទេ ដូច្នេះគួរប្រើជាមួយប្រតិបត្តិការដូចជា sum ឬ count។ បើចង់ទុកក្នុងអថេរ ត្រូវ import java.util.stream.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Stream&lt;String&gt; ps = set.parallelStream();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+        int sum = set.parallelStream()
+                     .mapToInt(Integer::intValue)
+                     .sum();
+        System.out.println(sum);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">15</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.6 new ArrayList&lt;&gt;(set)</div>
+                <div class="khmer-line">បំប្លែង set ទៅជា ArrayList ដោយ copy element ទាំងអស់។ List អាចមានតម្លៃស្ទួន និងប្រើ index (get(i)) បាន ដែល set មិនអាច។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new ArrayList&lt;&gt;(set);  // to a list</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        List&lt;String&gt; list = new ArrayList&lt;&gt;(set);
+        list.add("A");
+        System.out.println(list);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C, A]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.7 new TreeSet&lt;&gt;(set)</div>
+                <div class="khmer-line">បំប្លែង set ទៅជា TreeSet ដែលរៀបលំដាប់ element ដោយស្វ័យប្រវត្តិ (ពីតូចទៅធំ ឬតាមលំដាប់អក្ខរក្រម)។ HashSet មិនមានលំដាប់ទេ ដូច្នេះនេះជាវិធីងាយៗដើម្បីបាន set ដែលរៀបរួច។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new TreeSet&lt;&gt;(set);  // to a sorted set</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(30, 10, 20));
+        TreeSet&lt;Integer&gt; sorted = new TreeSet&lt;&gt;(set);
+        System.out.println(set);
+        System.out.println(sorted);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[20, 10, 30]<br>[10, 20, 30]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">7 HashSet Copy</div>
+
+                <div class="subsection-h">7.1 set.clone()</div>
+                <div class="khmer-line">បង្កើត shallow copy នៃ HashSet ដែល set ថ្មីមាន element ដូចគ្នា តែ object នៅក្នុងនោះនៅតែជា object ដដែល (មិន copy ជ្រៅទេ)។ ត្រឡប់ Object ដូច្នេះត្រូវ cast ទៅ HashSet។ មានតែលើ HashSet ទេ មិនមានលើ interface Set។ ការ cast នឹងបង្ហាញ unchecked warning ដែលធម្មតា។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Object copy = set.clone();  // shallow copy (returns Object)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        HashSet&lt;String&gt; copy = (HashSet&lt;String&gt;) set.clone();
+        copy.add("D");
+        System.out.println(set);
+        System.out.println(copy);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]<br>[A, B, C, D]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">8 HashSet Static</div>
+
+                <div class="subsection-h">8.1 Set.of()</div>
+                <div class="khmer-line">បង្កើត Set ដែលមិនអាចកែប្រែបាន (immutable) ពី element ដែលផ្តល់ឱ្យ។ មានតាំងពី Java 9។ បោះ IllegalArgumentException បើមានតម្លៃស្ទួន និង NullPointerException បើមាន null។ ការហៅ add() ឬ remove() នឹងបោះ UnsupportedOperationException។ លំដាប់ពេលដើរមិនថេរទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set.of(a, b, c);  // immutable set (Java 9+), throws on duplicates</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = Set.of("A", "B", "C");
+        System.out.println(s.size());
+        System.out.println(s.contains("B"));
+        try {
+            s.add("D");
+        } catch (UnsupportedOperationException e) {
+            System.out.println("immutable");
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>true<br>immutable</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">8.2 Set.copyOf()</div>
+                <div class="khmer-line">បង្កើត Set immutable ដែលជា copy នៃ collection ដែលមានស្រាប់។ មានតាំងពី Java 10។ ខុសពី Set.of() ត្រង់វាអនុញ្ញាតតម្លៃស្ទួន (ត្រូវលុបចោល) តែបោះ NullPointerException បើមាន null។ ការកែ set ដើមក្រោយមក មិនប៉ះពាល់ copy ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set.copyOf(collection);  // immutable copy (Java 10+)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Set&lt;String&gt; copy = Set.copyOf(set);
+        set.add("D");
+        System.out.println(copy.size());
+        System.out.println(set.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>4</div>
+                    </div>
+                </div>
+
+                <div class="section-h">9 HashSet Object</div>
+
+                <div class="subsection-h">9.1 set.toString()</div>
+                <div class="khmer-line">ត្រឡប់ String តំណាងឱ្យ set ក្នុងទម្រង់ [a, b, c] ដោយ element ត្រូវបំបែកដោយ ", " ។ System.out.println(set) ហៅវាដោយស្វ័យប្រវត្តិ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String s = set.toString();  // [a, b, c]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String s = set.toString();
+        System.out.println(s);
+        System.out.println(s.length());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]<br>9</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.2 set.getClass()</div>
+                <div class="khmer-line">ត្រឡប់ Class object ដែលប្រាប់ប្រភេទពិតប្រាកដរបស់ object ពេល run។ ប្រើ getName() ដើម្បីបានឈ្មោះពេញ ឬ getSimpleName() ដើម្បីបានឈ្មោះខ្លី។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Class&lt;?&gt; c = set.getClass();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; set = new HashSet&lt;&gt;();
+        Class&lt;?&gt; c = set.getClass();
+        System.out.println(c.getName());
+        System.out.println(c.getSimpleName());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">java.util.HashSet<br>HashSet</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.3 set.wait()</div>
+                <div class="khmer-line">ធ្វើឱ្យ thread បច្ចុប្បន្នរង់ចាំរហូតដល់ thread ផ្សេងហៅ notify() ឬ notifyAll() លើ object ដដែល។ ត្រូវហៅក្នុង synchronized(set) ប្រសិនបើមិនដូច្នោះទេ នឹងបោះ IllegalMonitorStateException។ បោះ InterruptedException ដូច្នេះត្រូវ throws ឬ try-catch។ wait(ms) រង់ចាំត្រឹមពេលកំណត់។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.wait();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) throws InterruptedException {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;();
+        synchronized (set) {
+            set.wait(100);
+        }
+        System.out.println("waited 100 ms");
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">waited 100 ms</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.4 set.notify()</div>
+                <div class="khmer-line">ដាស់ thread មួយដែលកំពុងរង់ចាំ (wait) លើ set នេះ។ ត្រូវហៅក្នុង synchronized(set) ដូចគ្នា។ បើមាន thread រង់ចាំច្រើន JVM ជ្រើសរើសមួយតាមចិត្ត។ បើគ្មាន thread រង់ចាំ វាមិនធ្វើអ្វីទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.notify();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) throws InterruptedException {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;();
+        Thread t = new Thread(() -&gt; {
+            synchronized (set) {
+                try {
+                    set.wait();
+                } catch (InterruptedException e) { }
+                System.out.println("woke up");
+            }
+        });
+        t.start();
+        Thread.sleep(200);
+        synchronized (set) {
+            set.notify();
+        }
+        t.join();
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">woke up</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.5 set.notifyAll()</div>
+                <div class="khmer-line">ដាស់ thread ទាំងអស់ដែលកំពុងរង់ចាំ (wait) លើ set នេះ។ ត្រូវហៅក្នុង synchronized(set) ដូចគ្នា។ thread ដែលភ្ញាក់ឡើងនឹងប្រកួតគ្នាយក lock ម្តងមួយៗ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">set.notifyAll();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) throws InterruptedException {
+        HashSet&lt;String&gt; set = new HashSet&lt;&gt;();
+        Thread[] ts = new Thread[2];
+        for (int i = 0; i &lt; 2; i++) {
+            ts[i] = new Thread(() -&gt; {
+                synchronized (set) {
+                    try {
+                        set.wait();
+                    } catch (InterruptedException e) { }
+                    System.out.println("woke up");
+                }
+            });
+            ts[i].start();
+        }
+        Thread.sleep(200);
+        synchronized (set) {
+            set.notifyAll();
+        }
+        for (Thread t : ts) {
+            t.join();
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">woke up<br>woke up</div>
+                    </div>
+                </div>
+            </div>
+            <!--Unit 30F-->
             <div class="book-page" id="page-java-unit2-1">
                 <div class="stage">
                     <div class="unit-header">
@@ -92402,882 +93379,1944 @@ public class Main {
                         <svg width="18" height="26" viewBox="0 0 18 26"><path d="M0 0 L14 13 L0 26 Z" fill="url(#chev1)"/><defs><linearGradient id="chev1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff6b6b"/><stop offset="100%" stop-color="#c40000"/></linearGradient></defs></svg>
                         <svg width="18" height="26" viewBox="0 0 18 26"><path d="M0 0 L14 13 L0 26 Z" fill="url(#chev2)"/><defs><linearGradient id="chev2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4c14f"/><stop offset="100%" stop-color="#c47c00"/></linearGradient></defs></svg>
                         </div>
-                        <div class="unit-title">Connection</div>
+                        <div class="unit-title">util.Set</div>
                         <div class="speed-lines"></div>
                     </div>
                 </div>
-                <span class="page-right">DATABASE</span>
-  				<div class="section-h">1 Creating a Database Connection</div>
-  				<div class="subsection-h">1.1 DriverManager.getConnection(url)</div>
-  				<div class="khmer-line">ប្រើសម្រាប់ភ្ជាប់ទៅ Database ដោយប្រើ URL។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Connection con = DriverManager.getConnection(url);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.Connection;
-import java.sql.DriverManager;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        String url = "jdbc:mysql://localhost:3306/school";
-        Connection con = DriverManager.getConnection(url);
-        System.out.println("Connected!");
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Connected!</div>
-  					</div>
-  				</div>
+                <div class="section-h">1 Set Types</div>
 
-  				<div class="subsection-h">1.2 DriverManager.getConnection(url, user, password)</div>
-  				<div class="khmer-line">ប្រើសម្រាប់ភ្ជាប់ Database ដោយបញ្ចូល URL, ឈ្មោះអ្នកប្រើ និងពាក្យសម្ងាត់។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Connection con = DriverManager.getConnection(url, user, password);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.Connection;
-import java.sql.DriverManager;
+                <div class="subsection-h">1.1 new HashSet&lt;&gt;()</div>
+                <div class="khmer-line">HashSet ជា Set ដែលលឿនបំផុត ប៉ុន្តែមិនរក្សាលំដាប់ធាតុទេ។ ធាតុស្ទួនមិនត្រូវបានបន្ថែមទេ។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new HashSet&lt;&gt;();                 // fastest, no order</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        String url = "jdbc:mysql://localhost:3306/school";
-        String user = "root";
-        String password = "1234";
-        Connection con = DriverManager.getConnection(url, user, password);
-        System.out.println("Connected!");
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        s.add("A");
+        s.add("B");
+        s.add("C");
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Connected!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">1.3 DriverManager.getConnection(url, props)</div>
-  				<div class="khmer-line">ប្រើ Properties ដើម្បីផ្ញើព័ត៌មានដូចជា username និង password ទៅ Database។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Connection con = DriverManager.getConnection(url, props);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.Connection;
-import java.sql.DriverManager;
-import java.util.Properties;
+                <div class="subsection-h">1.2 new LinkedHashSet&lt;&gt;()</div>
+                <div class="khmer-line">LinkedHashSet រក្សាលំដាប់តាមពេលដែល add ចូល (insertion order)។ យឺតជាង HashSet បន្តិច ប៉ុន្តែលំដាប់ការពិនិត្យ/បោះពុម្ពតែងតែដូចដើម។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new LinkedHashSet&lt;&gt;();           // insertion order</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        String url = "jdbc:mysql://localhost:3306/school";
-        Properties props = new Properties();
-        props.setProperty("user", "root");
-        props.setProperty("password", "1234");
-        Connection con = DriverManager.getConnection(url, props);
-        System.out.println("Connected!");
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new LinkedHashSet&lt;&gt;();
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Connected!</div>
-  					</div>
-  				</div>
-  				<div class="subsection-h">1.4 dataSource.getConnection()</div>
-  				<div class="khmer-line">ប្រើ DataSource ដើម្បីទទួលបាន Connection ពីប្រព័ន្ធគ្រប់គ្រង Database Connection Pool។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Connection con = dataSource.getConnection();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.Connection;
-import javax.sql.DataSource;
-import com.mysql.cj.jdbc.MysqlDataSource;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        MysqlDataSource dataSource = new MysqlDataSource();
-        dataSource.setURL("jdbc:mysql://localhost:3306/school");
-        dataSource.setUser("root");
-        dataSource.setPassword("1234");
-        Connection con = dataSource.getConnection();
-        System.out.println("Connected!");
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Connected!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[C, A, B]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">1.5 dataSource.getConnection(user, pass)</div>
-  				<div class="khmer-line">ប្រើ DataSource ដើម្បីភ្ជាប់ Database ដោយបញ្ចូល username និង password នៅពេលស្នើសុំ Connection។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Connection con = dataSource.getConnection(user, pass);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.Connection;
-import javax.sql.DataSource;
-import com.mysql.cj.jdbc.MysqlDataSource;
+                <div class="subsection-h">1.3 new TreeSet&lt;&gt;()</div>
+                <div class="khmer-line">TreeSet តម្រៀបធាតុដោយស្វ័យប្រវត្តិ (sorted)។ ធាតុត្រូវតែជា Comparable (ដូច String, Integer) ឬត្រូវផ្តល់ Comparator បើមិនដូច្នោះទេនឹងមាន ClassCastException។ មិនអនុញ្ញាត null ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new TreeSet&lt;&gt;();                 // sorted (needs Comparable or a Comparator)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        MysqlDataSource dataSource = new MysqlDataSource();
-        dataSource.setURL("jdbc:mysql://localhost:3306/school");
-        String user = "root";
-        String pass = "1234";
-        Connection con = dataSource.getConnection(user, pass);
-        System.out.println("Connected!");
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new TreeSet&lt;&gt;();
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Connected!</div>
-  					</div>
-  				</div>
-  				<div class="section-h">2 Create Statements</div>
-  				<div class="subsection-h">2.1 con.createStatement()</div>
-  				<div class="khmer-line">ប្រើសម្រាប់បង្កើត Statement ដើម្បីដំណើរការ SQL ដោយផ្ទាល់។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Statement stmt = con.createStatement();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        Statement stmt = con.createStatement();
-        System.out.println("Statement created!");
-        stmt.close();
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Statement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.2 con.createStatement(resultSetType, resultSetConcurrency)</div>
-  				<div class="khmer-line">បង្កើត Statement ដោយកំណត់ប្រភេទ ResultSet និងរបៀបកែប្រែទិន្នន័យក្នុង ResultSet។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Statement stmt = con.createStatement(resultSetType, resultSetConcurrency);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">1.4 new TreeSet&lt;&gt;(comparator)</div>
+                <div class="khmer-line">បង្កើត TreeSet ដោយប្រើ Comparator ផ្ទាល់ខ្លួន ដើម្បីកំណត់លំដាប់តម្រៀប។ ឧទាហរណ៍ Comparator.reverseOrder() តម្រៀបពីធំទៅតូច។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new TreeSet&lt;&gt;(comparator);       // custom sort order</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        Statement stmt = con.createStatement(
-            ResultSet.TYPE_SCROLL_INSENSITIVE,
-            ResultSet.CONCUR_READ_ONLY
-        );
-        System.out.println("Statement created!");
-        stmt.close();
-        con.close();
+    public static void main(String[] args) {
+        Comparator&lt;String&gt; comparator = Comparator.reverseOrder();
+        Set&lt;String&gt; s = new TreeSet&lt;&gt;(comparator);
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Statement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[C, B, A]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.3 con.createStatement(type, concurrency, holdability)</div>
-  				<div class="khmer-line">បង្កើត Statement ដោយកំណត់ប្រភេទ ResultSet ការកែប្រែ និងការរក្សា ResultSet បន្ទាប់ពីបិទ Transaction។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Statement stmt = con.createStatement(type, concurrency, holdability);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">1.5 EnumSet.of()</div>
+                <div class="khmer-line">EnumSet ជា Set លឿនសម្រាប់តែ enum ប៉ុណ្ណោះ។ បង្កើតដោយ EnumSet.of(...) (មិនប្រើ new) ហើយធាតុតម្រៀបតាមលំដាប់ដែលប្រកាសក្នុង enum។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;Day&gt; s = EnumSet.of(Day.MON, Day.TUE);       // fast set for enums</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        Statement stmt = con.createStatement(
-            ResultSet.TYPE_FORWARD_ONLY,
-            ResultSet.CONCUR_READ_ONLY,
-            ResultSet.CLOSE_CURSORS_AT_COMMIT
-        );
-        System.out.println("Statement created!");
-        stmt.close();
-        con.close();
+    enum Day { MON, TUE, WED }
+
+    public static void main(String[] args) {
+        Set&lt;Day&gt; s = EnumSet.of(Day.MON, Day.TUE);
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Statement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[MON, TUE]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.4 con.prepareStatement(sql)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement សម្រាប់ SQL ដែលអាចប្រើសញ្ញា ? ដើម្បីដាក់តម្លៃនៅពេលក្រោយ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">1.6 ConcurrentHashMap.newKeySet()</div>
+                <div class="khmer-line">បង្កើត Set ដែល thread-safe ដោយផ្អែកលើ ConcurrentHashMap។ សមសម្រាប់ thread ច្រើនសរសេរក្នុងពេលតែមួយ។ ត្រូវ import java.util.concurrent.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = ConcurrentHashMap.newKeySet();   // thread-safe</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+import java.util.concurrent.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "SELECT * FROM students WHERE id = ?";
-        PreparedStatement ps = con.prepareStatement(sql);
-        ps.setInt(1, 1);
-        System.out.println("PreparedStatement created!");
-        ps.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = ConcurrentHashMap.newKeySet();
+        s.add("A");
+        s.add("B");
+        s.add("C");
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">PreparedStatement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.5 con.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement ដែលអាចទទួលបាន ID ដែល Database បង្កើតដោយស្វ័យប្រវត្តិ បន្ទាប់ពី INSERT។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">1.7 new CopyOnWriteArraySet&lt;&gt;()</div>
+                <div class="khmer-line">CopyOnWriteArraySet ជា Set ដែល thread-safe ដោយចម្លង array ទាំងមូលរាល់ពេលសរសេរ។ សមសម្រាប់អានច្រើន សរសេរតិច ហើយរក្សាលំដាប់ insertion។ ត្រូវ import java.util.concurrent.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new CopyOnWriteArraySet&lt;&gt;();     // thread-safe, few writes</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+import java.util.concurrent.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "INSERT INTO students(name) VALUES(?)";
-        PreparedStatement ps = con.prepareStatement(
-            sql, Statement.RETURN_GENERATED_KEYS
-        );
-        ps.setString(1, "XiaoXie");
-        ps.executeUpdate();
-        ResultSet rs = ps.getGeneratedKeys();
-        if (rs.next()) {
-            System.out.println("New ID: " + rs.getInt(1));
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new CopyOnWriteArraySet&lt;&gt;();
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[C, A, B]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">1.8 new ConcurrentSkipListSet&lt;&gt;()</div>
+                <div class="khmer-line">ConcurrentSkipListSet ជា Set ដែលទាំង thread-safe និង sorted (ដូច TreeSet តែប្រើបានជាមួយ thread ច្រើន)។ មិនអនុញ្ញាត null ទេ។ ត្រូវ import java.util.concurrent.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = new ConcurrentSkipListSet&lt;&gt;();   // thread-safe and sorted</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+import java.util.concurrent.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new ConcurrentSkipListSet&lt;&gt;();
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
+                <div class="section-h">2 Static Factory Methods</div>
+
+                <div class="subsection-h">2.1 Set.of()</div>
+                <div class="khmer-line">Set.of() បង្កើត Set ទទេដែលមិនអាចកែប្រែបាន (immutable, Java 9+)។ បើហៅ add, remove ឬ clear នឹងបោះ UnsupportedOperationException។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = Set.of();                          // empty</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = Set.of();
+        System.out.println(s.size());
+        try {
+            s.add("A");
+        } catch (UnsupportedOperationException e) {
+            System.out.println("immutable");
         }
-        rs.close();
-        ps.close();
-        con.close();
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">New ID: 1</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">0<br>immutable</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.6 con.prepareStatement(sql, int[] columnIndexes)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement ដោយបញ្ជាក់លេខជួរឈរ ដែលចង់ទទួលបានតម្លៃបន្ទាប់ពី INSERT។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql, columnIndexes);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">2.2 Set.of(a, b, c)</div>
+                <div class="khmer-line">Set.of(a, b, c) បង្កើត immutable Set ពីធាតុដែលផ្តល់ឱ្យ (រហូតដល់ 10 ធាតុ ហើយមាន varargs សម្រាប់ច្រើនជាងនេះ)។ ធាតុស្ទួននឹងបោះ IllegalArgumentException, null នឹងបោះ NullPointerException ហើយលំដាប់ធាតុមិនទៀងទាត់ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = Set.of(a, b, c);                   // up to 10 elements, also varargs for more</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "INSERT INTO students(name) VALUES(?)";
-        int[] columns = {1};
-        PreparedStatement ps = con.prepareStatement(sql, columns);
-        ps.setString(1, "XiaoXie");
-        ps.executeUpdate();
-        ResultSet rs = ps.getGeneratedKeys();
-        if (rs.next()) {
-            System.out.println("Generated value: " + rs.getInt(1));
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = Set.of("A", "B", "C");
+        System.out.println(s.size());
+        System.out.println(s.contains("B"));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>true</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">2.3 Set.copyOf()</div>
+                <div class="khmer-line">Set.copyOf(collection) បង្កើត immutable Set ដោយចម្លងពី collection ផ្សេង (Java 10+)។ ផ្ទុយពី Set.of() វាអនុញ្ញាតឱ្យ collection ដើមមានធាតុស្ទួន ហើយនឹងលុបស្ទួនចោល។ បើមាន null នឹងបោះ NullPointerException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = Set.copyOf(collection);            // immutable copy (Java 10+), duplicates allowed in source</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        List&lt;String&gt; list = Arrays.asList("A", "B", "A");
+        Set&lt;String&gt; s = Set.copyOf(list);
+        System.out.println(list.size());
+        System.out.println(s.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>2</div>
+                    </div>
+                </div>
+
+                <div class="section-h">3 Add</div>
+
+                <div class="subsection-h">3.1 s.add()</div>
+                <div class="khmer-line">s.add(e) បន្ថែមធាតុចូល Set។ ត្រឡប់ true បើបន្ថែមបាន ហើយ false បើធាតុនោះមានរួចហើយ (Set មិនទទួលធាតុស្ទួនទេ)។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.add(e);                           // true if added, false if already present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        System.out.println(s.add("A"));
+        System.out.println(s.add("A"));
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false<br>[A]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">3.2 s.addAll()</div>
+                <div class="khmer-line">s.addAll(collection) បន្ថែមធាតុទាំងអស់ពី collection ផ្សេងចូល Set (ជា union)។ ត្រឡប់ true បើ Set ផ្លាស់ប្តូរ (មានធាតុថ្មីយ៉ាងហោចណាស់មួយ)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.addAll(collection);                // true if the set changed (union)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B"));
+        List&lt;String&gt; other = Arrays.asList("B", "C");
+        boolean changed = s.addAll(other);
+        System.out.println(changed);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">4 Check</div>
+
+                <div class="subsection-h">4.1 s.contains()</div>
+                <div class="khmer-line">s.contains(o) ពិនិត្យថាតើធាតុ o មានក្នុង Set ឬអត់។ ត្រឡប់ true បើមាន ហើយ false បើគ្មាន។ HashSet ពិនិត្យលឿនខ្លាំង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.contains(o);                      // true if present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        System.out.println(s.contains("B"));
+        System.out.println(s.contains("Z"));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.2 s.containsAll()</div>
+                <div class="khmer-line">s.containsAll(collection) ពិនិត្យថាតើធាតុទាំងអស់ក្នុង collection មានក្នុង Set ឬអត់។ ត្រឡប់ true បើទាំងអស់មាន (ពិនិត្យ subset)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.containsAll(collection);           // true if all present (subset check)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        System.out.println(s.containsAll(Arrays.asList("A", "B")));
+        System.out.println(s.containsAll(Arrays.asList("A", "Z")));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.3 s.isEmpty()</div>
+                <div class="khmer-line">s.isEmpty() ត្រឡប់ true បើ Set គ្មានធាតុសោះ ហើយ false បើមានធាតុយ៉ាងហោចណាស់មួយ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.isEmpty();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        System.out.println(s.isEmpty());
+        s.add("A");
+        System.out.println(s.isEmpty());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.4 s.size()</div>
+                <div class="khmer-line">s.size() ត្រឡប់ចំនួនធាតុក្នុង Set ជា int។ ធាតុស្ទួនមិនត្រូវបានរាប់ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">int n = s.size();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        s.add("A");
+        s.add("B");
+        s.add("A");
+        System.out.println(s.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">2</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.5 s.equals()</div>
+                <div class="khmer-line">s.equals(obj) ត្រឡប់ true បើ obj ក៏ជា Set ដែរ ហើយមានធាតុដូចគ្នាបេះបិទ។ លំដាប់ធាតុមិនត្រូវបានគិតទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.equals(obj);                      // same elements (order ignored)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; a = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        Set&lt;Integer&gt; b = new HashSet&lt;&gt;(Arrays.asList(3, 2, 1));
+        Set&lt;Integer&gt; c = new HashSet&lt;&gt;(Arrays.asList(1, 2));
+        System.out.println(a.equals(b));
+        System.out.println(a.equals(c));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">4.6 s.hashCode()</div>
+                <div class="khmer-line">s.hashCode() ត្រឡប់ hash code របស់ Set ជា int ដែលស្មើនឹងផលបូកនៃ hashCode របស់ធាតុនីមួយៗ។ Set ដែលស្មើគ្នា (equals) តែងមាន hashCode ដូចគ្នា។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">int h = s.hashCode();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        System.out.println(s.hashCode());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">6</div>
+                    </div>
+                </div>
+
+                <div class="section-h">5 Remove</div>
+
+                <div class="subsection-h">5.1 s.remove()</div>
+                <div class="khmer-line">s.remove(o) លុបធាតុ o ចេញពី Set។ ត្រឡប់ true បើធាតុនោះមានហើយត្រូវបានលុប ហើយ false បើគ្មានធាតុនោះ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.remove(o);                        // true if it was present</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        System.out.println(s.remove("B"));
+        System.out.println(s.remove("Z"));
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false<br>[A, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.2 s.removeAll()</div>
+                <div class="khmer-line">s.removeAll(collection) លុបធាតុទាំងអស់ដែលមានក្នុង collection ចេញពី Set (difference: this minus other)។ ត្រឡប់ true បើ Set ផ្លាស់ប្តូរ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.removeAll(collection);             // difference (this minus other)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C", "D"));
+        boolean changed = s.removeAll(Arrays.asList("B", "C"));
+        System.out.println(changed);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[A, D]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.3 s.retainAll()</div>
+                <div class="khmer-line">s.retainAll(collection) រក្សាទុកតែធាតុដែលមានក្នុង collection ផងដែរ ហើយលុបធាតុផ្សេងទៀតចោល (intersection)។ ត្រឡប់ true បើ Set ផ្លាស់ប្តូរ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.retainAll(collection);             // intersection</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        boolean changed = s.retainAll(Arrays.asList("B", "C", "D"));
+        System.out.println(changed);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.4 s.removeIf()</div>
+                <div class="khmer-line">s.removeIf(predicate) លុបធាតុទាំងអស់ដែលត្រូវនឹងលក្ខខណ្ឌ (predicate, ជាធម្មតាជា lambda)។ ត្រឡប់ true បើមានធាតុត្រូវបានលុបយ៉ាងហោចណាស់មួយ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = s.removeIf(predicate);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+        boolean changed = s.removeIf(n -&gt; n % 2 == 0);
+        System.out.println(changed);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[1, 3, 5]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">5.5 s.clear()</div>
+                <div class="khmer-line">s.clear() លុបធាតុទាំងអស់ចេញពី Set ធ្វើឱ្យវាទទេ។ មិនត្រឡប់តម្លៃអ្វីទេ (void)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">s.clear();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        s.clear();
+        System.out.println(s);
+        System.out.println(s.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[]<br>0</div>
+                    </div>
+                </div>
+                <div class="section-h">6 Looping</div>
+
+                <div class="subsection-h">6.1 for (String x : s)</div>
+                <div class="khmer-line">for-each loop ដើរតាមធាតុនីមួយៗក្នុង Set ម្តងមួយៗ។ HashSet មិនមាន index ទេ ដូច្នេះមិនអាចប្រើ s.get(i) បានទេ។ មិនត្រូវ add ឬ remove ធាតុក្នុង Set ខណៈដើរ loop បើមិនដូច្នោះនឹងបោះ ConcurrentModificationException។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">for (String x : s) { }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        for (String x : s) {
+            System.out.println(x);
         }
-        rs.close();
-        ps.close();
-        con.close();
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Generated value: 2</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>B<br>C</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.7 con.prepareStatement(sql, String[] columnNames)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement ដោយបញ្ជាក់ឈ្មោះជួរឈរ ដែលចង់ទទួលបានតម្លៃបន្ទាប់ពី INSERT។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql, columnNames);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">6.2 s.forEach()</div>
+                <div class="khmer-line">s.forEach(consumer) ដើរតាមធាតុនីមួយៗ ហើយអនុវត្ត consumer (ជាធម្មតាជា lambda ឬ method reference) លើធាតុនោះ។ វាខ្លីជាង for-each loop។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">s.forEach(consumer);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "INSERT INTO students(name) VALUES(?)";
-        String[] columns = {"id"};
-        PreparedStatement ps = con.prepareStatement(sql, columns);
-        ps.setString(1, "Sokha");
-        ps.executeUpdate();
-        ResultSet rs = ps.getGeneratedKeys();
-        if (rs.next()) {
-            System.out.println("Generated ID: " + rs.getInt("id"));
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        s.forEach(x -&gt; System.out.println(x));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>B<br>C</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">6.3 s.iterator()</div>
+                <div class="khmer-line">s.iterator() ត្រឡប់ Iterator សម្រាប់ដើរតាមធាតុ ដោយប្រើ hasNext() និង next()។ ជាវិធីតែមួយគត់ដែលអាចលុបធាតុដោយសុវត្ថិភាពខណៈដើរ ដោយហៅ it.remove()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Iterator&lt;String&gt; it = s.iterator();                     // supports remove()</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Iterator&lt;String&gt; it = s.iterator();
+        while (it.hasNext()) {
+            if (it.next().equals("B")) {
+                it.remove();
+            }
         }
-        rs.close();
-        ps.close();
-        con.close();
+        System.out.println(s);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Generated ID: 3</div>
-  					</div>
-  				</div>
-  				<div class="subsection-h">2.8 con.prepareStatement(sql, type, concurrency)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement ដោយកំណត់ប្រភេទ ResultSet និងរបៀបកែប្រែទិន្នន័យ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql, type, concurrency);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "SELECT * FROM students";
-        PreparedStatement ps = con.prepareStatement(
-            sql,
-            ResultSet.TYPE_SCROLL_INSENSITIVE,
-            ResultSet.CONCUR_READ_ONLY
-        );
-        System.out.println("PreparedStatement created!");
-        ps.close();
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">PreparedStatement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.9 con.prepareStatement(sql, type, concurrency, holdability)</div>
-  				<div class="khmer-line">បង្កើត PreparedStatement ដោយកំណត់ប្រភេទ ResultSet ការកែប្រែ និងការរក្សា ResultSet បន្ទាប់ពី Commit។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">PreparedStatement ps = con.prepareStatement(sql, type, concurrency, holdability);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">6.4 s.spliterator()</div>
+                <div class="khmer-line">s.spliterator() ត្រឡប់ Spliterator ដែលអាចបែងចែកធាតុសម្រាប់ដំណើរការស្របគ្នា (parallel)។ ត្រូវ import java.util.*។ ក្នុងការប្រើប្រាស់ធម្មតា ប្រើ for-each ឬ stream ងាយជាង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Spliterator&lt;String&gt; sp = s.spliterator();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "SELECT * FROM students";
-        PreparedStatement ps = con.prepareStatement(
-            sql,
-            ResultSet.TYPE_FORWARD_ONLY,
-            ResultSet.CONCUR_READ_ONLY,
-            ResultSet.CLOSE_CURSORS_AT_COMMIT
-        );
-        System.out.println("PreparedStatement created!");
-        ps.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Spliterator&lt;String&gt; sp = s.spliterator();
+        System.out.println(sp.estimateSize());
+        sp.forEachRemaining(x -&gt; System.out.println(x));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">PreparedStatement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>A<br>B<br>C</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.10 con.prepareCall(sql)</div>
-  				<div class="khmer-line">បង្កើត CallableStatement ដើម្បីហៅ Stored Procedure នៅក្នុង Database។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">CallableStatement cs = con.prepareCall("{call my_procedure(?, ?)}");</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        CallableStatement cs = con.prepareCall(
-            "{call my_procedure(?, ?)}"
-        );
-        System.out.println("CallableStatement created!");
-        cs.close();
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">CallableStatement created!</div>
-  					</div>
-  				</div>
+                <div class="section-h">7 Convert</div>
 
-  				<div class="subsection-h">2.11 con.prepareCall(sql, type, concurrency)</div>
-  				<div class="khmer-line">បង្កើត CallableStatement ដោយកំណត់ប្រភេទ ResultSet និងរបៀបកែប្រែទិន្នន័យ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">CallableStatement cs = con.prepareCall(sql, type, concurrency);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.1 s.toArray()</div>
+                <div class="khmer-line">s.toArray() បម្លែង Set ទៅជា Object[]។ ប្រភេទត្រូវបានបាត់បង់ ដូច្នេះមិនអាចដាក់ចូល String[] ដោយផ្ទាល់បានទេ។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Object[] arr = s.toArray();                      // Object[]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "{call my_procedure(?, ?)}";
-        CallableStatement cs = con.prepareCall(
-            sql,
-            ResultSet.TYPE_SCROLL_INSENSITIVE,
-            ResultSet.CONCUR_READ_ONLY
-        );
-        System.out.println("CallableStatement created!");
-        cs.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Object[] arr = s.toArray();
+        System.out.println(arr.length);
+        System.out.println(Arrays.toString(arr));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">CallableStatement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.12 con.prepareCall(sql, type, concurrency, holdability)</div>
-  				<div class="khmer-line">បង្កើត CallableStatement ដោយកំណត់ប្រភេទ ResultSet ការកែប្រែ និងការរក្សា ResultSet បន្ទាប់ពី Commit។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">CallableStatement cs = con.prepareCall(sql, type, concurrency, holdability);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.2 s.toArray(new String[0])</div>
+                <div class="khmer-line">s.toArray(new String[0]) បម្លែង Set ទៅជា String[] ដែលមានប្រភេទត្រឹមត្រូវ។ array ទទេ new String[0] ប្រើតែសម្រាប់កំណត់ប្រភេទ ហើយ Java នឹងបង្កើត array ទំហំត្រឹមត្រូវឱ្យ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String[] arr = s.toArray(new String[0]);         // String[]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "{call my_procedure(?, ?)}";
-        CallableStatement cs = con.prepareCall(
-            sql,
-            ResultSet.TYPE_FORWARD_ONLY,
-            ResultSet.CONCUR_READ_ONLY,
-            ResultSet.CLOSE_CURSORS_AT_COMMIT
-        );
-        System.out.println("CallableStatement created!");
-        cs.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String[] arr = s.toArray(new String[0]);
+        System.out.println(arr.length);
+        System.out.println(Arrays.toString(arr));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">CallableStatement created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">2.13 con.nativeSQL(sql)</div>
-  				<div class="khmer-line">ប្រើសម្រាប់បម្លែង SQL ទៅជាទម្រង់ SQL ដែល Database អាចប្រើបាន។ វាមិនដំណើរការ SQL នោះទេ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">String nativeSql = con.nativeSQL(sql);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.3 s.toArray(String[]::new)</div>
+                <div class="khmer-line">s.toArray(String[]::new) ធ្វើដូច toArray(new String[0]) ដែរ ប៉ុន្តែប្រើ method reference ជាមួយ IntFunction (Java 11+)។ ត្រឡប់ String[]។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String[] arr = s.toArray(String[]::new);         // String[] (Java 11+)</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        String sql = "SELECT * FROM students";
-        String nativeSql = con.nativeSQL(sql);
-        System.out.println(nativeSql);
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String[] arr = s.toArray(String[]::new);
+        System.out.println(arr.length);
+        System.out.println(Arrays.toString(arr));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">SELECT * FROM students</div>
-  					</div>
-  				</div>
-  				<div class="section-h">3 Transactions</div>
-  				<div class="subsection-h">3.1 con.setAutoCommit(false)</div>
-  				<div class="khmer-line">បិទការរក្សាទុកទិន្នន័យដោយស្វ័យប្រវត្តិ ដើម្បីអាចប្រើ commit() ឬ rollback() ដោយខ្លួនឯង។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.setAutoCommit(false);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
-public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        System.out.println("AutoCommit disabled!");
-        con.rollback();
-        con.close();
-    }
-}</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">AutoCommit disabled!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>[A, B, C]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.2 con.getAutoCommit()</div>
-  				<div class="khmer-line">ពិនិត្យថា AutoCommit បើក ឬបិទ។ វាត្រឡប់តម្លៃ true ឬ false។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">boolean result = con.getAutoCommit();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.4 s.stream()</div>
+                <div class="khmer-line">s.stream() បង្កើត Stream ពី Set ដើម្បីដំណើរការធាតុជាខ្សែសង្វាក់ (filter, map, collect, ...)។ Set ដើមមិនត្រូវបានកែប្រែទេ។ ត្រូវ import java.util.*; និង java.util.stream.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Stream&lt;String&gt; st = s.stream();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+import java.util.stream.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        System.out.println(con.getAutoCommit());
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        Stream&lt;String&gt; st = s.stream();
+        st.map(x -&gt; x.toLowerCase()).forEach(x -&gt; System.out.println(x));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">true</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">a<br>b<br>c</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.3 con.commit()</div>
-  				<div class="khmer-line">រក្សាទុកការផ្លាស់ប្តូរទិន្នន័យទាំងអស់ក្នុង Transaction ទៅក្នុង Database ជាអចិន្ត្រៃយ៍។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.commit();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.5 s.parallelStream()</div>
+                <div class="khmer-line">s.parallelStream() បង្កើត Stream ដែលដំណើរការស្របគ្នាលើ thread ច្រើន។ លំដាប់នៃការដំណើរការមិនទៀងទាត់ ដូច្នេះប្រើជាមួយប្រតិបត្តិការដូចជា sum ឬ count ជាជាង forEach។ ត្រូវ import java.util.stream.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Stream&lt;String&gt; st = s.parallelStream();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+import java.util.stream.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Statement stmt = con.createStatement();
-        stmt.executeUpdate(
-            "UPDATE students SET name = 'XiaoXie' WHERE id = 1"
-        );
-        con.commit();
-        System.out.println("Changes saved!");
-        stmt.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4));
+        int sum = s.parallelStream().mapToInt(n -&gt; n).sum();
+        System.out.println(sum);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Changes saved!</div>
-  					</div>
-  				</div>
-  				<div class="subsection-h">3.4 con.rollback()</div>
-  				<div class="khmer-line">បោះបង់ការផ្លាស់ប្តូរទិន្នន័យទាំងអស់ ចាប់ពី Commit ចុងក្រោយ ឬចាប់ផ្តើម Transaction មក។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.rollback();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">10</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">7.6 new ArrayList&lt;&gt;(s)</div>
+                <div class="khmer-line">new ArrayList&lt;&gt;(s) បម្លែង Set ទៅជា List ដោយចម្លងធាតុទាំងអស់។ List មាន index ដូច្នេះអាចប្រើ get(i) និង sort បាន។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">List&lt;String&gt; list = new ArrayList&lt;&gt;(s);                 // to a list</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Statement stmt = con.createStatement();
-        stmt.executeUpdate(
-            "UPDATE students SET name = 'XiaoXie' WHERE id = 1"
-        );
-        con.rollback();
-        System.out.println("Changes cancelled!");
-        stmt.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        List&lt;String&gt; list = new ArrayList&lt;&gt;(s);
+        System.out.println(list);
+        System.out.println(list.get(0));
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Changes cancelled!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]<br>A</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.5 con.rollback(savepoint)</div>
-  				<div class="khmer-line">បោះបង់ការផ្លាស់ប្តូរទិន្នន័យត្រឡប់ទៅកាន់ Savepoint ដែលបានកំណត់ ដោយមិនបោះបង់ Transaction ទាំងមូល។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.rollback(savepoint);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">7.7 new TreeSet&lt;&gt;(s)</div>
+                <div class="khmer-line">new TreeSet&lt;&gt;(s) បម្លែង Set ទៅជា Set ដែលតម្រៀបដោយស្វ័យប្រវត្តិ (sorted) ដោយចម្លងធាតុទាំងអស់។ ធាតុត្រូវតែជា Comparable។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; sorted = new TreeSet&lt;&gt;(s);                 // to a sorted set</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Statement stmt = con.createStatement();
-        stmt.executeUpdate(
-            "UPDATE students SET name = 'XiaoXie' WHERE id = 1"
-        );
-        Savepoint sp = con.setSavepoint("point1");
-        stmt.executeUpdate(
-            "UPDATE students SET name = 'Sokha' WHERE id = 2"
-        );
-        con.rollback(sp);
-        con.commit();
-        System.out.println("Rolled back to savepoint!");
-        stmt.close();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(30, 10, 20));
+        Set&lt;Integer&gt; sorted = new TreeSet&lt;&gt;(s);
+        System.out.println(s);
+        System.out.println(sorted);
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Rolled back to savepoint!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[20, 10, 30]<br>[10, 20, 30]</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.6 con.setSavepoint()</div>
-  				<div class="khmer-line">បង្កើត Savepoint ដោយមិនដាក់ឈ្មោះ ដើម្បីអាចត្រឡប់ទៅចំណុចនោះវិញនៅពេលក្រោយ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Savepoint sp = con.setSavepoint();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="section-h">8 From Object</div>
+
+                <div class="subsection-h">8.1 s.toString()</div>
+                <div class="khmer-line">s.toString() ត្រឡប់ String តំណាងឱ្យ Set ក្នុងទម្រង់ [a, b, c]។ System.out.println(s) ហៅ toString() នេះដោយស្វ័យប្រវត្តិ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String str = s.toString();                       // [a, b, c]</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Savepoint sp = con.setSavepoint();
-        System.out.println("Savepoint created!");
-        con.rollback();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String str = s.toString();
+        System.out.println(str);
+        System.out.println(str.length());
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Savepoint created!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]<br>9</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.7 con.setSavepoint("name")</div>
-  				<div class="khmer-line">បង្កើត Savepoint ដោយដាក់ឈ្មោះ ដើម្បីងាយស្រួលសម្គាល់ចំណុចដែលចង់ត្រឡប់ទៅវិញ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">Savepoint sp = con.setSavepoint("name");</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">8.2 s.getClass()</div>
+                <div class="khmer-line">s.getClass() ត្រឡប់ Class object ដែលបង្ហាញប្រភេទពិតរបស់ object ពេល run (runtime type)។ ប្រើ getName() ដើម្បីទទួលបានឈ្មោះពេញរួមទាំង package។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Class&lt;?&gt; c = s.getClass();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Savepoint sp = con.setSavepoint("point1");
-        System.out.println("Savepoint: " + sp.getSavepointName());
-        con.rollback();
-        con.close();
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        Class&lt;?&gt; c = s.getClass();
+        System.out.println(c.getName());
+        System.out.println(c.getSimpleName());
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Savepoint: point1</div>
-  					</div>
-  				</div>
-  				<div class="subsection-h">3.8 con.releaseSavepoint(savepoint)</div>
-  				<div class="khmer-line">លុបចោល Savepoint ដែលបានបង្កើត ព្រោះលែងត្រូវការវាទៀត។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.releaseSavepoint(savepoint);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">java.util.HashSet<br>HashSet</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">8.3 s.wait()</div>
+                <div class="khmer-line">s.wait() ធ្វើឱ្យ thread បច្ចុប្បន្នរង់ចាំរហូតដល់ thread ផ្សេងហៅ notify()។ ត្រូវហៅក្នុង synchronized (s) { } ហើយត្រូវ handle InterruptedException។ ឧទាហរណ៍ប្រើ wait(100) ដើម្បីកុំឱ្យ program ជាប់រហូត។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">s.wait();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setAutoCommit(false);
-        Savepoint sp = con.setSavepoint("point1");
-        con.releaseSavepoint(sp);
-        System.out.println("Savepoint released!");
-        con.rollback();
-        con.close();
+    public static void main(String[] args) throws InterruptedException {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        synchronized (s) {
+            s.wait(100);
+        }
+        System.out.println("done waiting");
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Savepoint released!</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">done waiting</div>
+                    </div>
+                </div>
 
-  				<div class="subsection-h">3.9 con.setTransactionIsolation(Connection.TRANSACTION_READ_COMMITTED)</div>
-  				<div class="khmer-line">កំណត់កម្រិត Isolation ដើម្បីឱ្យ Transaction អាចអានបានតែទិន្នន័យដែលបាន Commit រួចប៉ុណ្ណោះ។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">con.setTransactionIsolation(Connection.TRANSACTION_READ_COMMITTED);</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                <div class="subsection-h">8.4 s.notify()</div>
+                <div class="khmer-line">s.notify() ដាស់ thread មួយដែលកំពុង wait() លើ object s។ ត្រូវហៅក្នុង synchronized (s) { } ដូចគ្នា។ ឧទាហរណ៍ប្រើ thread ជំនួយ ហើយ Thread.sleep(200) ដើម្បីឱ្យវារង់ចាំជាមុនសិន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">s.notify();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setTransactionIsolation(
-            Connection.TRANSACTION_READ_COMMITTED
-        );
-        System.out.println("Isolation level set!");
-        con.close();
+    public static void main(String[] args) throws InterruptedException {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        Thread t = new Thread(() -&gt; {
+            synchronized (s) {
+                try {
+                    s.wait();
+                } catch (InterruptedException e) { }
+                System.out.println("woke up");
+            }
+        });
+        t.start();
+        Thread.sleep(200);
+        synchronized (s) {
+            s.notify();
+        }
+        t.join();
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Isolation level set!</div>
-  					</div>
-  				</div>
-  				<div class="subsection-h">3.10 con.getTransactionIsolation()</div>
-  				<div class="khmer-line">ពិនិត្យកម្រិត Transaction Isolation បច្ចុប្បន្នរបស់ Connection។</div>
-  				<div class="code-row">
-  					<span class="code-label syntax">Syntax</span>
-  					<span class="code-inline">int level = con.getTransactionIsolation();</span>
-  				</div>
-  				<div class="example-output-row">
-  					<div class="example-col">
-  						<span class="code-label example">Example</span>
-  						<div class="code-box">import java.sql.*;
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">woke up</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">8.5 s.notifyAll()</div>
+                <div class="khmer-line">s.notifyAll() ដាស់ thread ទាំងអស់ដែលកំពុង wait() លើ object s (ខុសពី notify() ដែលដាស់តែមួយ)។ ត្រូវហៅក្នុង synchronized (s) { }។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">s.notifyAll();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
 public class Main {
-    public static void main(String[] args) throws Exception {
-        Connection con = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/school", "root", "1234"
-        );
-        con.setTransactionIsolation(
-            Connection.TRANSACTION_READ_COMMITTED
-        );
-        int level = con.getTransactionIsolation();
-        System.out.println("Isolation level: " + level);
-        con.close();
+    public static void main(String[] args) throws InterruptedException {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        Runnable task = () -&gt; {
+            synchronized (s) {
+                try {
+                    s.wait();
+                } catch (InterruptedException e) { }
+                System.out.println("woke up");
+            }
+        };
+        Thread t1 = new Thread(task);
+        Thread t2 = new Thread(task);
+        t1.start();
+        t2.start();
+        Thread.sleep(200);
+        synchronized (s) {
+            s.notifyAll();
+        }
+        t1.join();
+        t2.join();
     }
 }</div>
-  					</div>
-  					<div class="output-col">
-  						<span class="code-label output">Output</span>
-  						<div class="output-text">Isolation level: 2</div>
-  					</div>
-  				</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">woke up<br>woke up</div>
+                    </div>
+                </div>
+                <div class="section-h">9 LinkedHashSet Extra</div>
 
+                <div class="subsection-h">9.1 lhs.addFirst()</div>
+                <div class="khmer-line">lhs.addFirst(e) បន្ថែមធាតុ e ទៅដើមបង្អស់នៃ LinkedHashSet (Java 21+, SequencedSet)។ បើធាតុនោះមានរួចហើយ វានឹងត្រូវបានផ្លាស់ទៅដើមវិញ។ មិនត្រឡប់តម្លៃអ្វីទេ (void)។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">lhs.addFirst(e);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("B", "C"));
+        lhs.addFirst("A");
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
 
+                <div class="subsection-h">9.2 lhs.addLast()</div>
+                <div class="khmer-line">lhs.addLast(e) បន្ថែមធាតុ e ទៅចុងបំផុតនៃ LinkedHashSet (Java 21+)។ បើធាតុនោះមានរួចហើយ វានឹងត្រូវបានផ្លាស់ទៅចុងវិញ។ មិនត្រឡប់តម្លៃអ្វីទេ (void)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">lhs.addLast(e);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B"));
+        lhs.addLast("C");
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]</div>
+                    </div>
+                </div>
 
+                <div class="subsection-h">9.3 lhs.getFirst()</div>
+                <div class="khmer-line">lhs.getFirst() ត្រឡប់ធាតុដំបូងបំផុតនៃ LinkedHashSet ដោយមិនលុបវាចេញ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String first = lhs.getFirst();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String first = lhs.getFirst();
+        System.out.println(first);
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>[A, B, C]</div>
+                    </div>
+                </div>
 
-            </div>
+                <div class="subsection-h">9.4 lhs.getLast()</div>
+                <div class="khmer-line">lhs.getLast() ត្រឡប់ធាតុចុងក្រោយបំផុតនៃ LinkedHashSet ដោយមិនលុបវាចេញ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String last = lhs.getLast();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String last = lhs.getLast();
+        System.out.println(last);
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">C<br>[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.5 lhs.removeFirst()</div>
+                <div class="khmer-line">lhs.removeFirst() លុបធាតុដំបូងបំផុតចេញពី LinkedHashSet ហើយត្រឡប់ធាតុនោះ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String removed = lhs.removeFirst();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String removed = lhs.removeFirst();
+        System.out.println(removed);
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>[B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.6 lhs.removeLast()</div>
+                <div class="khmer-line">lhs.removeLast() លុបធាតុចុងក្រោយបំផុតចេញពី LinkedHashSet ហើយត្រឡប់ធាតុនោះ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">String removed = lhs.removeLast();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        String removed = lhs.removeLast();
+        System.out.println(removed);
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">C<br>[A, B]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">9.7 lhs.reversed()</div>
+                <div class="khmer-line">lhs.reversed() ត្រឡប់ទិដ្ឋភាព (view) ដែលមានលំដាប់បញ្ច្រាស (Java 21+)។ វាមិនចម្លងទេ ដូច្នេះបើកែ Set ដើម view នឹងប្តូរតាម។ ប្រភេទដែលត្រឡប់គឺ SequencedSet។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">SequencedSet&lt;String&gt; rev = lhs.reversed();                  // reversed view</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
+        SequencedSet&lt;String&gt; rev = lhs.reversed();
+        System.out.println(rev);
+        System.out.println(lhs);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[C, B, A]<br>[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">10 TreeSet Extra</div>
+
+                <div class="subsection-h">10.1 ts.first()</div>
+                <div class="khmer-line">ts.first() ត្រឡប់ធាតុតូចបំផុតក្នុង TreeSet (SortedSet)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.first();                         // smallest</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(30, 10, 40, 20));
+        System.out.println(ts);
+        System.out.println(ts.first());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[10, 20, 30, 40]<br>10</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.2 ts.last()</div>
+                <div class="khmer-line">ts.last() ត្រឡប់ធាតុធំបំផុតក្នុង TreeSet។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.last();                          // largest</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(30, 10, 40, 20));
+        System.out.println(ts.last());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">40</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.3 ts.lower()</div>
+                <div class="khmer-line">ts.lower(e) ត្រឡប់ធាតុធំបំផុតដែលតូចជាង e យ៉ាងតឹងរ៉ឹង (&lt; e)។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.lower(e);                        // greatest element &lt; e</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.lower(25));
+        System.out.println(ts.lower(20));
+        System.out.println(ts.lower(10));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">20<br>10<br>null</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.4 ts.floor()</div>
+                <div class="khmer-line">ts.floor(e) ត្រឡប់ធាតុធំបំផុតដែលតូចជាង ឬស្មើ e (&lt;= e)។ ខុសពី lower() ត្រង់ថាបើ e មានក្នុង Set វានឹងត្រឡប់ e ផ្ទាល់។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.floor(e);                        // greatest element &lt;= e</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.floor(25));
+        System.out.println(ts.floor(20));
+        System.out.println(ts.floor(5));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">20<br>20<br>null</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.5 ts.higher()</div>
+                <div class="khmer-line">ts.higher(e) ត្រឡប់ធាតុតូចបំផុតដែលធំជាង e យ៉ាងតឹងរ៉ឹង (&gt; e)។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.higher(e);                       // smallest element &gt; e</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.higher(25));
+        System.out.println(ts.higher(20));
+        System.out.println(ts.higher(40));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">30<br>30<br>null</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.6 ts.ceiling()</div>
+                <div class="khmer-line">ts.ceiling(e) ត្រឡប់ធាតុតូចបំផុតដែលធំជាង ឬស្មើ e (&gt;= e)។ បើ e មានក្នុង Set វានឹងត្រឡប់ e ផ្ទាល់។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.ceiling(e);                     // smallest element &gt;= e</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.ceiling(25));
+        System.out.println(ts.ceiling(20));
+        System.out.println(ts.ceiling(45));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">30<br>20<br>null</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.7 ts.pollFirst()</div>
+                <div class="khmer-line">ts.pollFirst() លុបធាតុតូចបំផុតចេញពី TreeSet ហើយត្រឡប់ធាតុនោះ។ បើ Set ទទេ នឹងត្រឡប់ null (មិនបោះ exception ដូច first())។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.pollFirst();                     // remove and return smallest</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.pollFirst());
+        System.out.println(ts);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">10<br>[20, 30, 40]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.8 ts.pollLast()</div>
+                <div class="khmer-line">ts.pollLast() លុបធាតុធំបំផុតចេញពី TreeSet ហើយត្រឡប់ធាតុនោះ។ បើ Set ទទេ នឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Integer x = ts.pollLast();                      // remove and return largest</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        System.out.println(ts.pollLast());
+        System.out.println(ts);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">40<br>[10, 20, 30]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.9 ts.headSet()</div>
+                <div class="khmer-line">ts.headSet(to) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុដែលតូចជាង to (មិនរួមបញ្ចូល to)។ ជាមួយ headSet(to, inclusive) អាចជ្រើសថារួមបញ្ចូល to ឬអត់ (true = រួមបញ្ចូល)។ វាជា view មិនមែនចម្លងទេ ដូច្នេះការកែប្រែប៉ះពាល់ Set ដើម។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.headSet(to);  /  NavigableSet&lt;Integer&gt; b = ts.headSet(to, inclusive);     // elements before "to"</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        SortedSet&lt;Integer&gt; a = ts.headSet(30);
+        NavigableSet&lt;Integer&gt; b = ts.headSet(30, true);
+        System.out.println(a);
+        System.out.println(b);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[10, 20]<br>[10, 20, 30]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.10 ts.tailSet()</div>
+                <div class="khmer-line">ts.tailSet(from) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុចាប់ពី from ឡើងទៅ (រួមបញ្ចូល from)។ ជាមួយ tailSet(from, inclusive) អាចជ្រើសថារួមបញ្ចូល from ឬអត់ (false = មិនរួមបញ្ចូល)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.tailSet(from);  /  NavigableSet&lt;Integer&gt; b = ts.tailSet(from, inclusive);     // elements from "from"</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        SortedSet&lt;Integer&gt; a = ts.tailSet(30);
+        NavigableSet&lt;Integer&gt; b = ts.tailSet(30, false);
+        System.out.println(a);
+        System.out.println(b);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[30, 40]<br>[40]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.11 ts.subSet()</div>
+                <div class="khmer-line">ts.subSet(from, to) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុចាប់ពី from (រួមបញ្ចូល) ដល់ to (មិនរួមបញ្ចូល)។ ជាមួយ subSet(from, fromInc, to, toInc) អាចជ្រើសថារួមបញ្ចូលចុងទាំងពីរឬអត់។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.subSet(from, to);  /  NavigableSet&lt;Integer&gt; b = ts.subSet(from, fromInc, to, toInc);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        SortedSet&lt;Integer&gt; a = ts.subSet(20, 40);
+        NavigableSet&lt;Integer&gt; b = ts.subSet(20, false, 40, true);
+        System.out.println(a);
+        System.out.println(b);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[20, 30]<br>[30, 40]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.12 ts.descendingSet()</div>
+                <div class="khmer-line">ts.descendingSet() ត្រឡប់ទិដ្ឋភាព (view) នៃ Set ដែលមានលំដាប់បញ្ច្រាស (ធំទៅតូច)។ វាជា view មិនមែនចម្លងទេ ដូច្នេះការកែប្រែប៉ះពាល់ Set ដើម។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">NavigableSet&lt;Integer&gt; rev = ts.descendingSet();                // reverse view</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        NavigableSet&lt;Integer&gt; rev = ts.descendingSet();
+        System.out.println(rev);
+        System.out.println(ts);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[40, 30, 20, 10]<br>[10, 20, 30, 40]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.13 ts.descendingIterator()</div>
+                <div class="khmer-line">ts.descendingIterator() ត្រឡប់ Iterator ដែលដើរតាមធាតុពីធំទៅតូច។ ប្រើ hasNext() និង next() ដូច iterator() ធម្មតា។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Iterator&lt;Integer&gt; it = ts.descendingIterator();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
+        Iterator&lt;Integer&gt; it = ts.descendingIterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">40<br>30<br>20<br>10</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">10.14 ts.comparator()</div>
+                <div class="khmer-line">ts.comparator() ត្រឡប់ Comparator ដែល TreeSet ប្រើសម្រាប់តម្រៀប។ បើ TreeSet ប្រើលំដាប់ធម្មជាតិ (natural ordering) វានឹងត្រឡប់ null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Comparator&lt;? super Integer&gt; c = ts.comparator();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        TreeSet&lt;Integer&gt; ts1 = new TreeSet&lt;&gt;();
+        TreeSet&lt;Integer&gt; ts2 = new TreeSet&lt;&gt;(Comparator.reverseOrder());
+        System.out.println(ts1.comparator());
+        System.out.println(ts2.comparator() != null);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">null<br>true</div>
+                    </div>
+                </div>
+                <div class="section-h">11 EnumSet Extra</div>
+
+                <div class="subsection-h">11.1 EnumSet.of(a, b, c)</div>
+                <div class="khmer-line">EnumSet.of(a, b, c) បង្កើត EnumSet ពីតម្លៃ enum ដែលផ្តល់ឱ្យ (មិនប្រើ new)។ ធាតុតែងតែតម្រៀបតាមលំដាប់ដែលប្រកាសក្នុង enum មិនមែនតាមលំដាប់ដែលសរសេរទេ។ មិនអនុញ្ញាត null ទេ។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.of(a, b, c);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        EnumSet&lt;Day&gt; s = EnumSet.of(Day.FRI, Day.MON, Day.WED);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[MON, WED, FRI]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">11.2 EnumSet.noneOf()</div>
+                <div class="khmer-line">EnumSet.noneOf(Day.class) បង្កើត EnumSet ទទេសម្រាប់ប្រភេទ enum ដែលបានកំណត់។ ត្រូវការ Day.class ដើម្បីឱ្យ Java ដឹងថា enum ប្រភេទណា។ បន្ទាប់មកអាច add ធាតុចូលបាន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.noneOf(Day.class);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        EnumSet&lt;Day&gt; s = EnumSet.noneOf(Day.class);
+        System.out.println(s);
+        s.add(Day.SUN);
+        s.add(Day.MON);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[]<br>[MON, SUN]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">11.3 EnumSet.allOf()</div>
+                <div class="khmer-line">EnumSet.allOf(Day.class) បង្កើត EnumSet ដែលមានតម្លៃ enum ទាំងអស់ តាមលំដាប់ដែលបានប្រកាស។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.allOf(Day.class);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        EnumSet&lt;Day&gt; s = EnumSet.allOf(Day.class);
+        System.out.println(s);
+        System.out.println(s.size());
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[MON, TUE, WED, THU, FRI, SAT, SUN]<br>7</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">11.4 EnumSet.range()</div>
+                <div class="khmer-line">EnumSet.range(from, to) បង្កើត EnumSet ដែលមានតម្លៃ enum ចាប់ពី from ដល់ to តាមលំដាប់ដែលបានប្រកាស (រួមបញ្ចូលទាំងពីរចុង)។ បើ from នៅក្រោយ to នឹងបោះ IllegalArgumentException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.range(Day.MON, Day.FRI);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        EnumSet&lt;Day&gt; s = EnumSet.range(Day.MON, Day.FRI);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[MON, TUE, WED, THU, FRI]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">11.5 EnumSet.complementOf()</div>
+                <div class="khmer-line">EnumSet.complementOf(set) ត្រឡប់ EnumSet ថ្មីដែលមានតម្លៃ enum ទាំងអស់ដែល មិន មានក្នុង set ដើម (complement)។ Set ដើមមិនត្រូវបានកែប្រែទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; other = EnumSet.complementOf(set);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        EnumSet&lt;Day&gt; weekdays = EnumSet.range(Day.MON, Day.FRI);
+        EnumSet&lt;Day&gt; weekend = EnumSet.complementOf(weekdays);
+        System.out.println(weekend);
+        System.out.println(weekdays);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[SAT, SUN]<br>[MON, TUE, WED, THU, FRI]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">11.6 EnumSet.copyOf()</div>
+                <div class="khmer-line">EnumSet.copyOf(collection) បង្កើត EnumSet ដោយចម្លងពី collection ផ្សេង ហើយលុបធាតុស្ទួនចោល។ បើ collection មិនមែនជា EnumSet ហើយវាទទេ នឹងបោះ IllegalArgumentException ព្រោះ Java មិនអាចដឹងប្រភេទ enum បាន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.copyOf(collection);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
+
+    public static void main(String[] args) {
+        List&lt;Day&gt; list = Arrays.asList(Day.WED, Day.MON, Day.WED);
+        EnumSet&lt;Day&gt; s = EnumSet.copyOf(list);
+        System.out.println(list.size());
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">3<br>[MON, WED]</div>
+                    </div>
+                </div>
+
+                <div class="section-h">12 Collections Helpers</div>
+
+                <div class="subsection-h">12.1 Collections.unmodifiableSet()</div>
+                <div class="khmer-line">Collections.unmodifiableSet(s) ត្រឡប់ទិដ្ឋភាពបានតែអាន (read-only view) នៃ Set ដើម។ បើហៅ add ឬ remove លើ view នឹងបោះ UnsupportedOperationException ប៉ុន្តែបើកែ Set ដើម view នឹងប្តូរតាម។ ត្រូវ import java.util.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; ro = Collections.unmodifiableSet(s);                   // read-only view</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B"));
+        Set&lt;String&gt; ro = Collections.unmodifiableSet(s);
+        s.add("C");
+        System.out.println(ro);
+        try {
+            ro.add("D");
+        } catch (UnsupportedOperationException e) {
+            System.out.println("read-only");
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A, B, C]<br>read-only</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.2 Collections.synchronizedSet()</div>
+                <div class="khmer-line">Collections.synchronizedSet(s) ឃ្លាំង Set ដើមឱ្យ thread-safe (ម្តងមួយ thread ក្នុងមួយពេល)។ ប៉ុន្តែពេលដើរ loop លើវា ត្រូវសរសេរក្នុង synchronized (safe) { } ដោយខ្លួនឯង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; safe = Collections.synchronizedSet(s);                // thread-safe wrapper</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        Set&lt;String&gt; safe = Collections.synchronizedSet(s);
+        safe.add("A");
+        safe.add("B");
+        safe.add("C");
+        synchronized (safe) {
+            for (String x : safe) {
+                System.out.println(x);
+            }
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">A<br>B<br>C</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.3 Collections.emptySet()</div>
+                <div class="khmer-line">Collections.emptySet() ត្រឡប់ Set ទទេដែលមិនអាចកែប្រែបាន (immutable)។ ប្រើជំនួស null នៅពេលមិនមានធាតុ។ បើហៅ add នឹងបោះ UnsupportedOperationException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; e = Collections.emptySet();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; e = Collections.emptySet();
+        System.out.println(e);
+        System.out.println(e.size());
+        try {
+            e.add("A");
+        } catch (UnsupportedOperationException ex) {
+            System.out.println("immutable");
+        }
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[]<br>0<br>immutable</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.4 Collections.singleton()</div>
+                <div class="khmer-line">Collections.singleton(x) ត្រឡប់ Set ដែលមានតែធាតុ x មួយប៉ុណ្ណោះ ហើយមិនអាចកែប្រែបាន (immutable)។ អនុញ្ញាតឱ្យ x ជា null។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; one = Collections.singleton(x);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; one = Collections.singleton("A");
+        System.out.println(one);
+        System.out.println(one.size());
+        System.out.println(one.contains("A"));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[A]<br>1<br>true</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.5 Collections.disjoint()</div>
+                <div class="khmer-line">Collections.disjoint(s1, s2) ត្រឡប់ true បើ collection ទាំងពីរ គ្មានធាតុរួមគ្នាសោះ ហើយ false បើមានធាតុរួមយ៉ាងហោចណាស់មួយ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean b = Collections.disjoint(s1, s2);                     // true if nothing in common</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;Integer&gt; s1 = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
+        Set&lt;Integer&gt; s2 = new HashSet&lt;&gt;(Arrays.asList(4, 5));
+        Set&lt;Integer&gt; s3 = new HashSet&lt;&gt;(Arrays.asList(3, 4));
+        System.out.println(Collections.disjoint(s1, s2));
+        System.out.println(Collections.disjoint(s1, s3));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>false</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.6 Collections.addAll()</div>
+                <div class="khmer-line">Collections.addAll(s, a, b, c) បន្ថែមធាតុច្រើនចូល Set ក្នុងពេលតែមួយ (varargs)។ ត្រឡប់ true បើ Set ផ្លាស់ប្តូរ។ ងាយជាងហៅ add() ម្តងមួយៗ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean changed = Collections.addAll(s, a, b, c);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Set&lt;String&gt; s = new HashSet&lt;&gt;();
+        boolean changed = Collections.addAll(s, "A", "B", "C");
+        System.out.println(changed);
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">true<br>[A, B, C]</div>
+                    </div>
+                </div>
+
+                <div class="subsection-h">12.7 Collections.newSetFromMap()</div>
+                <div class="khmer-line">Collections.newSetFromMap(map) បង្កើត Set ដែលប្រើ Map ជាមូលដ្ឋាន ដូច្នេះវាទទួលលក្ខណៈរបស់ Map នោះ (ឧ. LinkedHashMap រក្សាលំដាប់ insertion)។ Map ត្រូវតែទទេ ហើយមានប្រភេទ Map&lt;E, Boolean&gt;។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Set&lt;String&gt; s = Collections.newSetFromMap(map);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Map&lt;String, Boolean&gt; map = new LinkedHashMap&lt;&gt;();
+        Set&lt;String&gt; s = Collections.newSetFromMap(map);
+        s.add("C");
+        s.add("A");
+        s.add("B");
+        System.out.println(s);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <div class="output-text">[C, A, B]</div>
+                    </div>
+                </div>
+              </div>
             <!--Unit 57F-->
             <div class="book-page" id="page-java-unit2-1">
                 <div class="stage">
