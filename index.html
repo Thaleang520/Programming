@@ -32832,6 +32832,7 @@ dtype: int64</div>
                         <div class="speed-lines"></div>
                     </div>
                 </div>
+                <!-- #region 1 Array creation -->
                 <div class="section-h">1 Array creation</div>
                 <div class="subsection-h">1.1 np.array([])</div>
                 <div class="khmer-line">np.array()វិធីសាស្ត្រទូទៅបំផុតសម្រាប់បង្កើត Array មួយវិមាត្រ (1D Array ឬ Vector) ដែលមានចំនួនធាតុមិនកំណត់ ។ វាយកបញ្ជី (List) ដែលមានស្រាប់នៅក្នុង Python មកបំប្លែងទៅជាទម្រង់ទិន្នន័យដែលមានល្បឿនលឿនសម្រាប់កិច្ចការគណនា ។</div>
@@ -33528,6 +33529,8 @@ print(f"Y:\n{Y}")</div>
  [0 0 9]]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 2 Shape &amp; structure -->
                 <div class="section-h">2 Shape &amp; structure</div>
 
                 <div class="subsection-h">2.1 np.reshape()</div>
@@ -34459,6 +34462,8 @@ print(result)</div>
  [0 0 0 0]]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 3 Math operations -->
                 <div class="section-h">3 Math operations</div>
 
                 <div class="subsection-h">3.1 np.add(a,b)</div>
@@ -34707,6 +34712,8 @@ print(result)</div>
                         <div class="output-text">[10. 20. 30. 40.]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 3 NumPy Mathematical Functions -->
                 <div class="section-h">3 NumPy Mathematical Functions</div>
                 <div class="subsection-h">3.13 np.sign()</div>
                 <div class="khmer-line">np.sign ប្រើសម្រាប់ពិនិត្យ និងបញ្ជាក់ពីសញ្ញាគណិតវិទ្យា (Sign/Indication) នៃធាតុនីមួយៗនៅក្នុង Array ថាតើវាជាលេខវិជ្ជមាន អវិជ្ជមាន ឬសូន្យ។</div>
@@ -35114,6 +35121,8 @@ print(np.heaviside(x, 0.5))</div>
                         <div class="output-text">[0.  0.5 1. ]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 4 Statistics &amp; Aggregation -->
                 <div class="section-h">4 Statistics &amp; Aggregation</div>
                 <div class="subsection-h">4.1 np.sum()</div>
                 <div class="khmer-line">ប្រើសម្រាប់បូកតម្លៃទាំងអស់ក្នុង Array។</div>
@@ -35961,6 +35970,8 @@ print(np.trapezoid(y))</div>
                         <div class="output-text">4.0</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 5 Linear Algebra -->
                 <div class="section-h">5 Linear Algebra</div>
 
                 <div class="subsection-h">5.1 np.dot()</div>
@@ -36523,6 +36534,8 @@ print(np.kron(a, b))</div>
  [18 21 24 28]]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 6 Random -->
                 <div class="section-h">6 Random</div>
 
                 <div class="subsection-h">6.1 np.random.rand()</div>
@@ -37003,6 +37016,8 @@ print(rng.normal(0, 1, 3).round(2))</div>
                         <div class="output-text">[ 0.30 -1.04  0.75]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 7 Sorting, Searching and Counting -->
                 <div class="section-h">7 Sorting, Searching and Counting</div>
 
                 <div class="subsection-h">7.1 np.sort()</div>
@@ -37371,6 +37386,8 @@ print(np.setxor1d(a, b))</div>
                         <div class="output-text">[1 2 5 6]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 8 Logical and Comparison -->
                 <div class="section-h">8 Logical and Comparison</div>
 
                 <div class="subsection-h">8.1 np.all()</div>
@@ -37892,6 +37909,8 @@ print(np.right_shift(20, 2))</div>
                         <div class="output-text">5</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 9 Type and Dtype Handling -->
                 <div class="section-h">9 Type and Dtype Handling</div>
 
                 <div class="subsection-h">9.1 a.astype()</div>
@@ -38216,6 +38235,8 @@ print(np.round(np.angle(z, deg=True), 2))</div>
                         <div class="output-text">[45.  0.]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 10 I/O (Input and Output) -->
                 <div class="section-h">10 I/O (Input and Output)</div>
 
                 <div class="subsection-h">10.1 np.save()</div>
@@ -38413,6 +38434,8 @@ print(a)</div>
                         <div class="output-text">[10 20 30]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 10 I/O (Input and Output) -->
                 <div class="section-h">10 I/O (Input and Output)</div>
 
                 <div class="subsection-h">10.1 np.save()</div>
@@ -38610,6 +38633,8 @@ print(a)</div>
                         <div class="output-text">[10 20 30]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 11 Set, Polynomial and Miscellaneous Math -->
                 <div class="section-h">11 Set, Polynomial and Miscellaneous Math</div>
 
                 <div class="subsection-h">11.1 np.poly()</div>
@@ -39074,6 +39099,8 @@ print(cols)</div>
 [0 1 2]</div>
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 12 Constants -->
                 <div class="section-h">12 Constants</div>
 
                 <div class="subsection-h">12.1 np.pi</div>
@@ -39191,6 +39218,8 @@ print(a[:, np.newaxis].shape)</div>
                     </div>
                 </div>
 
+                <!-- #endregion -->
+                <!-- #region 13 Utility and Information -->
                 <div class="section-h">13 Utility and Information</div>
 
                 <div class="subsection-h">13.1 np.info()</div>
@@ -39365,6 +39394,7 @@ print(np.array_repr(a))</div>
                         <div class="output-text">array([1, 2, 3])</div>
                     </div>
                 </div>
+                <!-- #endregion -->
             </div>
 
 
@@ -59504,6 +59534,7 @@ int main() {
                     </div>
                 </div>
             </div>
+
             <!--================================================================================================================================-->
             <!--Unit 1F-->
             <div class="book-page" id="page-java-unit1-1">
@@ -87990,7 +88021,7 @@ public class Main {
     public static void main(String[] args) {
         Map<Integer, Long> result = Stream.of("Apple", "Ant", "Banana")
             .collect(Collectors.groupingBy(String::length, Collectors.counting()));
-        System.out.println(new TreeMap<>(result));
+        System.out.println(new TreeMap&lt;>(result));
     }
 }</div>
   					</div>
@@ -88042,7 +88073,7 @@ public class Main {
     public static void main(String[] args) {
         Map<Integer, List<String>> result = Stream.of("Apple", "Ant", "Banana")
             .collect(Collectors.groupingByConcurrent(String::length));
-        System.out.println(new TreeMap<>(result));
+        System.out.println(new TreeMap&lt;>(result));
     }
 }</div>
   					</div>
@@ -88069,7 +88100,7 @@ public class Main {
                 String::length,
                 Collectors.counting()
             ));
-        System.out.println(new TreeMap<>(result));
+        System.out.println(new TreeMap&lt;>(result));
     }
 }</div>
   					</div>
@@ -92402,7 +92433,7 @@ public class Main {
                         <div class="speed-lines"></div>
                     </div>
                 </div>
-                <div class="section-h">1 HashSet</div>
+                <div class="section-h">1 CONSTRUCTORS</div>
 
                 <div class="subsection-h">1.1 new HashSet&lt;&gt;()</div>
                 <div class="khmer-line">បង្កើត HashSet ទទេ ដែលមាន capacity ដើម 16 និង load factor 0.75។ ត្រូវ import java.util.*។ HashSet មិនអនុញ្ញាតឱ្យមានតម្លៃស្ទួន ហើយមិនធានាលំដាប់នៃ element ទេ។</div>
@@ -92718,10 +92749,8 @@ public class Main {
                     </div>
                 </div>
 
-
-
-
                 <div class="section-h">4 HashSet Remove</div>
+
                 <div class="subsection-h">4.1 set.remove()</div>
                 <div class="khmer-line">លុប element ដែលផ្តល់ឱ្យចេញពី set។ ត្រឡប់ true បើវាមានក្នុង set ហើយត្រូវបានលុប ឬ false បើគ្មាន (set មិនផ្លាស់ប្តូរ)។</div>
                 <div class="code-row">
@@ -92732,6 +92761,7 @@ public class Main {
                     <div class="example-col">
                         <span class="code-label example">Example</span>
                         <div class="code-box">import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
         HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
@@ -92757,6 +92787,7 @@ public class Main {
                     <div class="example-col">
                         <span class="code-label example">Example</span>
                         <div class="code-box">import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
         HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
@@ -92783,6 +92814,7 @@ public class Main {
                     <div class="example-col">
                         <span class="code-label example">Example</span>
                         <div class="code-box">import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
         HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
@@ -92809,6 +92841,7 @@ public class Main {
                     <div class="example-col">
                         <span class="code-label example">Example</span>
                         <div class="code-box">import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
         HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5, 6));
@@ -92833,6 +92866,7 @@ public class Main {
                     <div class="example-col">
                         <span class="code-label example">Example</span>
                         <div class="code-box">import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
         HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
@@ -93366,7 +93400,7 @@ public class Main {
                     </div>
                 </div>
             </div>
-            <!--Unit 30F-->
+            <!--Unit 30-->
             <div class="book-page" id="page-java-unit2-1">
                 <div class="stage">
                     <div class="unit-header">
@@ -94003,1320 +94037,14 @@ public class Main {
                         <div class="output-text">[]<br>0</div>
                     </div>
                 </div>
-                <div class="section-h">6 Looping</div>
 
-                <div class="subsection-h">6.1 for (String x : s)</div>
-                <div class="khmer-line">for-each loop ដើរតាមធាតុនីមួយៗក្នុង Set ម្តងមួយៗ។ HashSet មិនមាន index ទេ ដូច្នេះមិនអាចប្រើ s.get(i) បានទេ។ មិនត្រូវ add ឬ remove ធាតុក្នុង Set ខណៈដើរ loop បើមិនដូច្នោះនឹងបោះ ConcurrentModificationException។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">for (String x : s) { }</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        for (String x : s) {
-            System.out.println(x);
-        }
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">A<br>B<br>C</div>
-                    </div>
-                </div>
 
-                <div class="subsection-h">6.2 s.forEach()</div>
-                <div class="khmer-line">s.forEach(consumer) ដើរតាមធាតុនីមួយៗ ហើយអនុវត្ត consumer (ជាធម្មតាជា lambda ឬ method reference) លើធាតុនោះ។ វាខ្លីជាង for-each loop។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">s.forEach(consumer);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        s.forEach(x -&gt; System.out.println(x));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">A<br>B<br>C</div>
-                    </div>
-                </div>
 
-                <div class="subsection-h">6.3 s.iterator()</div>
-                <div class="khmer-line">s.iterator() ត្រឡប់ Iterator សម្រាប់ដើរតាមធាតុ ដោយប្រើ hasNext() និង next()។ ជាវិធីតែមួយគត់ដែលអាចលុបធាតុដោយសុវត្ថិភាពខណៈដើរ ដោយហៅ it.remove()។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Iterator&lt;String&gt; it = s.iterator();                     // supports remove()</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        Iterator&lt;String&gt; it = s.iterator();
-        while (it.hasNext()) {
-            if (it.next().equals("B")) {
-                it.remove();
-            }
-        }
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, C]</div>
-                    </div>
-                </div>
 
-                <div class="subsection-h">6.4 s.spliterator()</div>
-                <div class="khmer-line">s.spliterator() ត្រឡប់ Spliterator ដែលអាចបែងចែកធាតុសម្រាប់ដំណើរការស្របគ្នា (parallel)។ ត្រូវ import java.util.*។ ក្នុងការប្រើប្រាស់ធម្មតា ប្រើ for-each ឬ stream ងាយជាង។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Spliterator&lt;String&gt; sp = s.spliterator();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        Spliterator&lt;String&gt; sp = s.spliterator();
-        System.out.println(sp.estimateSize());
-        sp.forEachRemaining(x -&gt; System.out.println(x));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">3<br>A<br>B<br>C</div>
-                    </div>
-                </div>
 
-                <div class="section-h">7 Convert</div>
 
-                <div class="subsection-h">7.1 s.toArray()</div>
-                <div class="khmer-line">s.toArray() បម្លែង Set ទៅជា Object[]។ ប្រភេទត្រូវបានបាត់បង់ ដូច្នេះមិនអាចដាក់ចូល String[] ដោយផ្ទាល់បានទេ។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Object[] arr = s.toArray();                      // Object[]</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        Object[] arr = s.toArray();
-        System.out.println(arr.length);
-        System.out.println(Arrays.toString(arr));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">3<br>[A, B, C]</div>
-                    </div>
-                </div>
 
-                <div class="subsection-h">7.2 s.toArray(new String[0])</div>
-                <div class="khmer-line">s.toArray(new String[0]) បម្លែង Set ទៅជា String[] ដែលមានប្រភេទត្រឹមត្រូវ។ array ទទេ new String[0] ប្រើតែសម្រាប់កំណត់ប្រភេទ ហើយ Java នឹងបង្កើត array ទំហំត្រឹមត្រូវឱ្យ។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String[] arr = s.toArray(new String[0]);         // String[]</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String[] arr = s.toArray(new String[0]);
-        System.out.println(arr.length);
-        System.out.println(Arrays.toString(arr));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">3<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">7.3 s.toArray(String[]::new)</div>
-                <div class="khmer-line">s.toArray(String[]::new) ធ្វើដូច toArray(new String[0]) ដែរ ប៉ុន្តែប្រើ method reference ជាមួយ IntFunction (Java 11+)។ ត្រឡប់ String[]។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String[] arr = s.toArray(String[]::new);         // String[] (Java 11+)</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String[] arr = s.toArray(String[]::new);
-        System.out.println(arr.length);
-        System.out.println(Arrays.toString(arr));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">3<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">7.4 s.stream()</div>
-                <div class="khmer-line">s.stream() បង្កើត Stream ពី Set ដើម្បីដំណើរការធាតុជាខ្សែសង្វាក់ (filter, map, collect, ...)។ Set ដើមមិនត្រូវបានកែប្រែទេ។ ត្រូវ import java.util.*; និង java.util.stream.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Stream&lt;String&gt; st = s.stream();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-import java.util.stream.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        Stream&lt;String&gt; st = s.stream();
-        st.map(x -&gt; x.toLowerCase()).forEach(x -&gt; System.out.println(x));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">a<br>b<br>c</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">7.5 s.parallelStream()</div>
-                <div class="khmer-line">s.parallelStream() បង្កើត Stream ដែលដំណើរការស្របគ្នាលើ thread ច្រើន។ លំដាប់នៃការដំណើរការមិនទៀងទាត់ ដូច្នេះប្រើជាមួយប្រតិបត្តិការដូចជា sum ឬ count ជាជាង forEach។ ត្រូវ import java.util.stream.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Stream&lt;String&gt; st = s.parallelStream();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-import java.util.stream.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3, 4));
-        int sum = s.parallelStream().mapToInt(n -&gt; n).sum();
-        System.out.println(sum);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">10</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">7.6 new ArrayList&lt;&gt;(s)</div>
-                <div class="khmer-line">new ArrayList&lt;&gt;(s) បម្លែង Set ទៅជា List ដោយចម្លងធាតុទាំងអស់។ List មាន index ដូច្នេះអាចប្រើ get(i) និង sort បាន។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">List&lt;String&gt; list = new ArrayList&lt;&gt;(s);                 // to a list</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        List&lt;String&gt; list = new ArrayList&lt;&gt;(s);
-        System.out.println(list);
-        System.out.println(list.get(0));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, B, C]<br>A</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">7.7 new TreeSet&lt;&gt;(s)</div>
-                <div class="khmer-line">new TreeSet&lt;&gt;(s) បម្លែង Set ទៅជា Set ដែលតម្រៀបដោយស្វ័យប្រវត្តិ (sorted) ដោយចម្លងធាតុទាំងអស់។ ធាតុត្រូវតែជា Comparable។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; sorted = new TreeSet&lt;&gt;(s);                 // to a sorted set</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;Integer&gt; s = new HashSet&lt;&gt;(Arrays.asList(30, 10, 20));
-        Set&lt;Integer&gt; sorted = new TreeSet&lt;&gt;(s);
-        System.out.println(s);
-        System.out.println(sorted);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[20, 10, 30]<br>[10, 20, 30]</div>
-                    </div>
-                </div>
-
-                <div class="section-h">8 From Object</div>
-
-                <div class="subsection-h">8.1 s.toString()</div>
-                <div class="khmer-line">s.toString() ត្រឡប់ String តំណាងឱ្យ Set ក្នុងទម្រង់ [a, b, c]។ System.out.println(s) ហៅ toString() នេះដោយស្វ័យប្រវត្តិ។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String str = s.toString();                       // [a, b, c]</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String str = s.toString();
-        System.out.println(str);
-        System.out.println(str.length());
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, B, C]<br>9</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">8.2 s.getClass()</div>
-                <div class="khmer-line">s.getClass() ត្រឡប់ Class object ដែលបង្ហាញប្រភេទពិតរបស់ object ពេល run (runtime type)។ ប្រើ getName() ដើម្បីទទួលបានឈ្មោះពេញរួមទាំង package។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Class&lt;?&gt; c = s.getClass();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        Class&lt;?&gt; c = s.getClass();
-        System.out.println(c.getName());
-        System.out.println(c.getSimpleName());
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">java.util.HashSet<br>HashSet</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">8.3 s.wait()</div>
-                <div class="khmer-line">s.wait() ធ្វើឱ្យ thread បច្ចុប្បន្នរង់ចាំរហូតដល់ thread ផ្សេងហៅ notify()។ ត្រូវហៅក្នុង synchronized (s) { } ហើយត្រូវ handle InterruptedException។ ឧទាហរណ៍ប្រើ wait(100) ដើម្បីកុំឱ្យ program ជាប់រហូត។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">s.wait();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) throws InterruptedException {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        synchronized (s) {
-            s.wait(100);
-        }
-        System.out.println("done waiting");
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">done waiting</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">8.4 s.notify()</div>
-                <div class="khmer-line">s.notify() ដាស់ thread មួយដែលកំពុង wait() លើ object s។ ត្រូវហៅក្នុង synchronized (s) { } ដូចគ្នា។ ឧទាហរណ៍ប្រើ thread ជំនួយ ហើយ Thread.sleep(200) ដើម្បីឱ្យវារង់ចាំជាមុនសិន។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">s.notify();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) throws InterruptedException {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        Thread t = new Thread(() -&gt; {
-            synchronized (s) {
-                try {
-                    s.wait();
-                } catch (InterruptedException e) { }
-                System.out.println("woke up");
-            }
-        });
-        t.start();
-        Thread.sleep(200);
-        synchronized (s) {
-            s.notify();
-        }
-        t.join();
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">woke up</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">8.5 s.notifyAll()</div>
-                <div class="khmer-line">s.notifyAll() ដាស់ thread ទាំងអស់ដែលកំពុង wait() លើ object s (ខុសពី notify() ដែលដាស់តែមួយ)។ ត្រូវហៅក្នុង synchronized (s) { }។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">s.notifyAll();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) throws InterruptedException {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        Runnable task = () -&gt; {
-            synchronized (s) {
-                try {
-                    s.wait();
-                } catch (InterruptedException e) { }
-                System.out.println("woke up");
-            }
-        };
-        Thread t1 = new Thread(task);
-        Thread t2 = new Thread(task);
-        t1.start();
-        t2.start();
-        Thread.sleep(200);
-        synchronized (s) {
-            s.notifyAll();
-        }
-        t1.join();
-        t2.join();
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">woke up<br>woke up</div>
-                    </div>
-                </div>
-                <div class="section-h">9 LinkedHashSet Extra</div>
-
-                <div class="subsection-h">9.1 lhs.addFirst()</div>
-                <div class="khmer-line">lhs.addFirst(e) បន្ថែមធាតុ e ទៅដើមបង្អស់នៃ LinkedHashSet (Java 21+, SequencedSet)។ បើធាតុនោះមានរួចហើយ វានឹងត្រូវបានផ្លាស់ទៅដើមវិញ។ មិនត្រឡប់តម្លៃអ្វីទេ (void)។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">lhs.addFirst(e);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("B", "C"));
-        lhs.addFirst("A");
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.2 lhs.addLast()</div>
-                <div class="khmer-line">lhs.addLast(e) បន្ថែមធាតុ e ទៅចុងបំផុតនៃ LinkedHashSet (Java 21+)។ បើធាតុនោះមានរួចហើយ វានឹងត្រូវបានផ្លាស់ទៅចុងវិញ។ មិនត្រឡប់តម្លៃអ្វីទេ (void)។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">lhs.addLast(e);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B"));
-        lhs.addLast("C");
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.3 lhs.getFirst()</div>
-                <div class="khmer-line">lhs.getFirst() ត្រឡប់ធាតុដំបូងបំផុតនៃ LinkedHashSet ដោយមិនលុបវាចេញ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String first = lhs.getFirst();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String first = lhs.getFirst();
-        System.out.println(first);
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">A<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.4 lhs.getLast()</div>
-                <div class="khmer-line">lhs.getLast() ត្រឡប់ធាតុចុងក្រោយបំផុតនៃ LinkedHashSet ដោយមិនលុបវាចេញ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String last = lhs.getLast();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String last = lhs.getLast();
-        System.out.println(last);
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">C<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.5 lhs.removeFirst()</div>
-                <div class="khmer-line">lhs.removeFirst() លុបធាតុដំបូងបំផុតចេញពី LinkedHashSet ហើយត្រឡប់ធាតុនោះ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String removed = lhs.removeFirst();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String removed = lhs.removeFirst();
-        System.out.println(removed);
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">A<br>[B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.6 lhs.removeLast()</div>
-                <div class="khmer-line">lhs.removeLast() លុបធាតុចុងក្រោយបំផុតចេញពី LinkedHashSet ហើយត្រឡប់ធាតុនោះ (Java 21+)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">String removed = lhs.removeLast();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        String removed = lhs.removeLast();
-        System.out.println(removed);
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">C<br>[A, B]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">9.7 lhs.reversed()</div>
-                <div class="khmer-line">lhs.reversed() ត្រឡប់ទិដ្ឋភាព (view) ដែលមានលំដាប់បញ្ច្រាស (Java 21+)។ វាមិនចម្លងទេ ដូច្នេះបើកែ Set ដើម view នឹងប្តូរតាម។ ប្រភេទដែលត្រឡប់គឺ SequencedSet។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">SequencedSet&lt;String&gt; rev = lhs.reversed();                  // reversed view</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        LinkedHashSet&lt;String&gt; lhs = new LinkedHashSet&lt;&gt;(Arrays.asList("A", "B", "C"));
-        SequencedSet&lt;String&gt; rev = lhs.reversed();
-        System.out.println(rev);
-        System.out.println(lhs);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[C, B, A]<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="section-h">10 TreeSet Extra</div>
-
-                <div class="subsection-h">10.1 ts.first()</div>
-                <div class="khmer-line">ts.first() ត្រឡប់ធាតុតូចបំផុតក្នុង TreeSet (SortedSet)។ បើ Set ទទេ នឹងបោះ NoSuchElementException។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.first();                         // smallest</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(30, 10, 40, 20));
-        System.out.println(ts);
-        System.out.println(ts.first());
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[10, 20, 30, 40]<br>10</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.2 ts.last()</div>
-                <div class="khmer-line">ts.last() ត្រឡប់ធាតុធំបំផុតក្នុង TreeSet។ បើ Set ទទេ នឹងបោះ NoSuchElementException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.last();                          // largest</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(30, 10, 40, 20));
-        System.out.println(ts.last());
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">40</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.3 ts.lower()</div>
-                <div class="khmer-line">ts.lower(e) ត្រឡប់ធាតុធំបំផុតដែលតូចជាង e យ៉ាងតឹងរ៉ឹង (&lt; e)។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.lower(e);                        // greatest element &lt; e</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.lower(25));
-        System.out.println(ts.lower(20));
-        System.out.println(ts.lower(10));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">20<br>10<br>null</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.4 ts.floor()</div>
-                <div class="khmer-line">ts.floor(e) ត្រឡប់ធាតុធំបំផុតដែលតូចជាង ឬស្មើ e (&lt;= e)។ ខុសពី lower() ត្រង់ថាបើ e មានក្នុង Set វានឹងត្រឡប់ e ផ្ទាល់។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.floor(e);                        // greatest element &lt;= e</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.floor(25));
-        System.out.println(ts.floor(20));
-        System.out.println(ts.floor(5));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">20<br>20<br>null</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.5 ts.higher()</div>
-                <div class="khmer-line">ts.higher(e) ត្រឡប់ធាតុតូចបំផុតដែលធំជាង e យ៉ាងតឹងរ៉ឹង (&gt; e)។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.higher(e);                       // smallest element &gt; e</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.higher(25));
-        System.out.println(ts.higher(20));
-        System.out.println(ts.higher(40));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">30<br>30<br>null</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.6 ts.ceiling()</div>
-                <div class="khmer-line">ts.ceiling(e) ត្រឡប់ធាតុតូចបំផុតដែលធំជាង ឬស្មើ e (&gt;= e)។ បើ e មានក្នុង Set វានឹងត្រឡប់ e ផ្ទាល់។ បើគ្មានធាតុបែបនោះ នឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.ceiling(e);                     // smallest element &gt;= e</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.ceiling(25));
-        System.out.println(ts.ceiling(20));
-        System.out.println(ts.ceiling(45));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">30<br>20<br>null</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.7 ts.pollFirst()</div>
-                <div class="khmer-line">ts.pollFirst() លុបធាតុតូចបំផុតចេញពី TreeSet ហើយត្រឡប់ធាតុនោះ។ បើ Set ទទេ នឹងត្រឡប់ null (មិនបោះ exception ដូច first())។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.pollFirst();                     // remove and return smallest</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.pollFirst());
-        System.out.println(ts);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">10<br>[20, 30, 40]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.8 ts.pollLast()</div>
-                <div class="khmer-line">ts.pollLast() លុបធាតុធំបំផុតចេញពី TreeSet ហើយត្រឡប់ធាតុនោះ។ បើ Set ទទេ នឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Integer x = ts.pollLast();                      // remove and return largest</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        System.out.println(ts.pollLast());
-        System.out.println(ts);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">40<br>[10, 20, 30]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.9 ts.headSet()</div>
-                <div class="khmer-line">ts.headSet(to) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុដែលតូចជាង to (មិនរួមបញ្ចូល to)។ ជាមួយ headSet(to, inclusive) អាចជ្រើសថារួមបញ្ចូល to ឬអត់ (true = រួមបញ្ចូល)។ វាជា view មិនមែនចម្លងទេ ដូច្នេះការកែប្រែប៉ះពាល់ Set ដើម។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.headSet(to);  /  NavigableSet&lt;Integer&gt; b = ts.headSet(to, inclusive);     // elements before "to"</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        SortedSet&lt;Integer&gt; a = ts.headSet(30);
-        NavigableSet&lt;Integer&gt; b = ts.headSet(30, true);
-        System.out.println(a);
-        System.out.println(b);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[10, 20]<br>[10, 20, 30]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.10 ts.tailSet()</div>
-                <div class="khmer-line">ts.tailSet(from) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុចាប់ពី from ឡើងទៅ (រួមបញ្ចូល from)។ ជាមួយ tailSet(from, inclusive) អាចជ្រើសថារួមបញ្ចូល from ឬអត់ (false = មិនរួមបញ្ចូល)។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.tailSet(from);  /  NavigableSet&lt;Integer&gt; b = ts.tailSet(from, inclusive);     // elements from "from"</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        SortedSet&lt;Integer&gt; a = ts.tailSet(30);
-        NavigableSet&lt;Integer&gt; b = ts.tailSet(30, false);
-        System.out.println(a);
-        System.out.println(b);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[30, 40]<br>[40]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.11 ts.subSet()</div>
-                <div class="khmer-line">ts.subSet(from, to) ត្រឡប់ទិដ្ឋភាព (view) នៃធាតុចាប់ពី from (រួមបញ្ចូល) ដល់ to (មិនរួមបញ្ចូល)។ ជាមួយ subSet(from, fromInc, to, toInc) អាចជ្រើសថារួមបញ្ចូលចុងទាំងពីរឬអត់។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">SortedSet&lt;Integer&gt; a = ts.subSet(from, to);  /  NavigableSet&lt;Integer&gt; b = ts.subSet(from, fromInc, to, toInc);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        SortedSet&lt;Integer&gt; a = ts.subSet(20, 40);
-        NavigableSet&lt;Integer&gt; b = ts.subSet(20, false, 40, true);
-        System.out.println(a);
-        System.out.println(b);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[20, 30]<br>[30, 40]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.12 ts.descendingSet()</div>
-                <div class="khmer-line">ts.descendingSet() ត្រឡប់ទិដ្ឋភាព (view) នៃ Set ដែលមានលំដាប់បញ្ច្រាស (ធំទៅតូច)។ វាជា view មិនមែនចម្លងទេ ដូច្នេះការកែប្រែប៉ះពាល់ Set ដើម។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">NavigableSet&lt;Integer&gt; rev = ts.descendingSet();                // reverse view</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        NavigableSet&lt;Integer&gt; rev = ts.descendingSet();
-        System.out.println(rev);
-        System.out.println(ts);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[40, 30, 20, 10]<br>[10, 20, 30, 40]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.13 ts.descendingIterator()</div>
-                <div class="khmer-line">ts.descendingIterator() ត្រឡប់ Iterator ដែលដើរតាមធាតុពីធំទៅតូច។ ប្រើ hasNext() និង next() ដូច iterator() ធម្មតា។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Iterator&lt;Integer&gt; it = ts.descendingIterator();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts = new TreeSet&lt;&gt;(Arrays.asList(10, 20, 30, 40));
-        Iterator&lt;Integer&gt; it = ts.descendingIterator();
-        while (it.hasNext()) {
-            System.out.println(it.next());
-        }
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">40<br>30<br>20<br>10</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">10.14 ts.comparator()</div>
-                <div class="khmer-line">ts.comparator() ត្រឡប់ Comparator ដែល TreeSet ប្រើសម្រាប់តម្រៀប។ បើ TreeSet ប្រើលំដាប់ធម្មជាតិ (natural ordering) វានឹងត្រឡប់ null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Comparator&lt;? super Integer&gt; c = ts.comparator();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        TreeSet&lt;Integer&gt; ts1 = new TreeSet&lt;&gt;();
-        TreeSet&lt;Integer&gt; ts2 = new TreeSet&lt;&gt;(Comparator.reverseOrder());
-        System.out.println(ts1.comparator());
-        System.out.println(ts2.comparator() != null);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">null<br>true</div>
-                    </div>
-                </div>
-                <div class="section-h">11 EnumSet Extra</div>
-
-                <div class="subsection-h">11.1 EnumSet.of(a, b, c)</div>
-                <div class="khmer-line">EnumSet.of(a, b, c) បង្កើត EnumSet ពីតម្លៃ enum ដែលផ្តល់ឱ្យ (មិនប្រើ new)។ ធាតុតែងតែតម្រៀបតាមលំដាប់ដែលប្រកាសក្នុង enum មិនមែនតាមលំដាប់ដែលសរសេរទេ។ មិនអនុញ្ញាត null ទេ។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.of(a, b, c);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        EnumSet&lt;Day&gt; s = EnumSet.of(Day.FRI, Day.MON, Day.WED);
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[MON, WED, FRI]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">11.2 EnumSet.noneOf()</div>
-                <div class="khmer-line">EnumSet.noneOf(Day.class) បង្កើត EnumSet ទទេសម្រាប់ប្រភេទ enum ដែលបានកំណត់។ ត្រូវការ Day.class ដើម្បីឱ្យ Java ដឹងថា enum ប្រភេទណា។ បន្ទាប់មកអាច add ធាតុចូលបាន។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.noneOf(Day.class);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        EnumSet&lt;Day&gt; s = EnumSet.noneOf(Day.class);
-        System.out.println(s);
-        s.add(Day.SUN);
-        s.add(Day.MON);
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[]<br>[MON, SUN]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">11.3 EnumSet.allOf()</div>
-                <div class="khmer-line">EnumSet.allOf(Day.class) បង្កើត EnumSet ដែលមានតម្លៃ enum ទាំងអស់ តាមលំដាប់ដែលបានប្រកាស។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.allOf(Day.class);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        EnumSet&lt;Day&gt; s = EnumSet.allOf(Day.class);
-        System.out.println(s);
-        System.out.println(s.size());
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[MON, TUE, WED, THU, FRI, SAT, SUN]<br>7</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">11.4 EnumSet.range()</div>
-                <div class="khmer-line">EnumSet.range(from, to) បង្កើត EnumSet ដែលមានតម្លៃ enum ចាប់ពី from ដល់ to តាមលំដាប់ដែលបានប្រកាស (រួមបញ្ចូលទាំងពីរចុង)។ បើ from នៅក្រោយ to នឹងបោះ IllegalArgumentException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.range(Day.MON, Day.FRI);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        EnumSet&lt;Day&gt; s = EnumSet.range(Day.MON, Day.FRI);
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[MON, TUE, WED, THU, FRI]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">11.5 EnumSet.complementOf()</div>
-                <div class="khmer-line">EnumSet.complementOf(set) ត្រឡប់ EnumSet ថ្មីដែលមានតម្លៃ enum ទាំងអស់ដែល មិន មានក្នុង set ដើម (complement)។ Set ដើមមិនត្រូវបានកែប្រែទេ។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; other = EnumSet.complementOf(set);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        EnumSet&lt;Day&gt; weekdays = EnumSet.range(Day.MON, Day.FRI);
-        EnumSet&lt;Day&gt; weekend = EnumSet.complementOf(weekdays);
-        System.out.println(weekend);
-        System.out.println(weekdays);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[SAT, SUN]<br>[MON, TUE, WED, THU, FRI]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">11.6 EnumSet.copyOf()</div>
-                <div class="khmer-line">EnumSet.copyOf(collection) បង្កើត EnumSet ដោយចម្លងពី collection ផ្សេង ហើយលុបធាតុស្ទួនចោល។ បើ collection មិនមែនជា EnumSet ហើយវាទទេ នឹងបោះ IllegalArgumentException ព្រោះ Java មិនអាចដឹងប្រភេទ enum បាន។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">EnumSet&lt;Day&gt; s = EnumSet.copyOf(collection);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    enum Day { MON, TUE, WED, THU, FRI, SAT, SUN }
-
-    public static void main(String[] args) {
-        List&lt;Day&gt; list = Arrays.asList(Day.WED, Day.MON, Day.WED);
-        EnumSet&lt;Day&gt; s = EnumSet.copyOf(list);
-        System.out.println(list.size());
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">3<br>[MON, WED]</div>
-                    </div>
-                </div>
-
-                <div class="section-h">12 Collections Helpers</div>
-
-                <div class="subsection-h">12.1 Collections.unmodifiableSet()</div>
-                <div class="khmer-line">Collections.unmodifiableSet(s) ត្រឡប់ទិដ្ឋភាពបានតែអាន (read-only view) នៃ Set ដើម។ បើហៅ add ឬ remove លើ view នឹងបោះ UnsupportedOperationException ប៉ុន្តែបើកែ Set ដើម view នឹងប្តូរតាម។ ត្រូវ import java.util.*។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; ro = Collections.unmodifiableSet(s);                   // read-only view</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;(Arrays.asList("A", "B"));
-        Set&lt;String&gt; ro = Collections.unmodifiableSet(s);
-        s.add("C");
-        System.out.println(ro);
-        try {
-            ro.add("D");
-        } catch (UnsupportedOperationException e) {
-            System.out.println("read-only");
-        }
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A, B, C]<br>read-only</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.2 Collections.synchronizedSet()</div>
-                <div class="khmer-line">Collections.synchronizedSet(s) ឃ្លាំង Set ដើមឱ្យ thread-safe (ម្តងមួយ thread ក្នុងមួយពេល)។ ប៉ុន្តែពេលដើរ loop លើវា ត្រូវសរសេរក្នុង synchronized (safe) { } ដោយខ្លួនឯង។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; safe = Collections.synchronizedSet(s);                // thread-safe wrapper</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        Set&lt;String&gt; safe = Collections.synchronizedSet(s);
-        safe.add("A");
-        safe.add("B");
-        safe.add("C");
-        synchronized (safe) {
-            for (String x : safe) {
-                System.out.println(x);
-            }
-        }
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">A<br>B<br>C</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.3 Collections.emptySet()</div>
-                <div class="khmer-line">Collections.emptySet() ត្រឡប់ Set ទទេដែលមិនអាចកែប្រែបាន (immutable)។ ប្រើជំនួស null នៅពេលមិនមានធាតុ។ បើហៅ add នឹងបោះ UnsupportedOperationException។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; e = Collections.emptySet();</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; e = Collections.emptySet();
-        System.out.println(e);
-        System.out.println(e.size());
-        try {
-            e.add("A");
-        } catch (UnsupportedOperationException ex) {
-            System.out.println("immutable");
-        }
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[]<br>0<br>immutable</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.4 Collections.singleton()</div>
-                <div class="khmer-line">Collections.singleton(x) ត្រឡប់ Set ដែលមានតែធាតុ x មួយប៉ុណ្ណោះ ហើយមិនអាចកែប្រែបាន (immutable)។ អនុញ្ញាតឱ្យ x ជា null។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; one = Collections.singleton(x);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; one = Collections.singleton("A");
-        System.out.println(one);
-        System.out.println(one.size());
-        System.out.println(one.contains("A"));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[A]<br>1<br>true</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.5 Collections.disjoint()</div>
-                <div class="khmer-line">Collections.disjoint(s1, s2) ត្រឡប់ true បើ collection ទាំងពីរ គ្មានធាតុរួមគ្នាសោះ ហើយ false បើមានធាតុរួមយ៉ាងហោចណាស់មួយ។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">boolean b = Collections.disjoint(s1, s2);                     // true if nothing in common</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;Integer&gt; s1 = new HashSet&lt;&gt;(Arrays.asList(1, 2, 3));
-        Set&lt;Integer&gt; s2 = new HashSet&lt;&gt;(Arrays.asList(4, 5));
-        Set&lt;Integer&gt; s3 = new HashSet&lt;&gt;(Arrays.asList(3, 4));
-        System.out.println(Collections.disjoint(s1, s2));
-        System.out.println(Collections.disjoint(s1, s3));
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">true<br>false</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.6 Collections.addAll()</div>
-                <div class="khmer-line">Collections.addAll(s, a, b, c) បន្ថែមធាតុច្រើនចូល Set ក្នុងពេលតែមួយ (varargs)។ ត្រឡប់ true បើ Set ផ្លាស់ប្តូរ។ ងាយជាងហៅ add() ម្តងមួយៗ។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">boolean changed = Collections.addAll(s, a, b, c);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Set&lt;String&gt; s = new HashSet&lt;&gt;();
-        boolean changed = Collections.addAll(s, "A", "B", "C");
-        System.out.println(changed);
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">true<br>[A, B, C]</div>
-                    </div>
-                </div>
-
-                <div class="subsection-h">12.7 Collections.newSetFromMap()</div>
-                <div class="khmer-line">Collections.newSetFromMap(map) បង្កើត Set ដែលប្រើ Map ជាមូលដ្ឋាន ដូច្នេះវាទទួលលក្ខណៈរបស់ Map នោះ (ឧ. LinkedHashMap រក្សាលំដាប់ insertion)។ Map ត្រូវតែទទេ ហើយមានប្រភេទ Map&lt;E, Boolean&gt;។</div>
-                <div class="code-row">
-                    <span class="code-label syntax">Syntax</span>
-                    <span class="code-inline">Set&lt;String&gt; s = Collections.newSetFromMap(map);</span>
-                </div>
-                <div class="example-output-row">
-                    <div class="example-col">
-                        <span class="code-label example">Example</span>
-                        <div class="code-box">import java.util.*;
-public class Main {
-    public static void main(String[] args) {
-        Map&lt;String, Boolean&gt; map = new LinkedHashMap&lt;&gt;();
-        Set&lt;String&gt; s = Collections.newSetFromMap(map);
-        s.add("C");
-        s.add("A");
-        s.add("B");
-        System.out.println(s);
-    }
-}</div>
-                    </div>
-                    <div class="output-col">
-                        <span class="code-label output">Output</span>
-                        <div class="output-text">[C, A, B]</div>
-                    </div>
-                </div>
-              </div>
+            </div>    
             <!--Unit 57F-->
             <div class="book-page" id="page-java-unit2-1">
                 <div class="stage">
@@ -106004,6 +104732,7 @@ public class Main {
                         <div class="speed-lines"></div>
                     </div>
                 </div>
+                <!-- #region 1 Color -->
                 <div class="section-h">1 Color</div>
 
                 <div class="subsection-h">1.1 new Color(r, g, b)</div>
@@ -106607,6 +105336,8 @@ public class Main {
                         <img src="awt1.18.png" alt="Orange panel with a label showing the RGB values converted from HSB" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 2 Font -->
                 <div class="section-h">2 Font</div>
 
                 <div class="subsection-h">2.1 new Font("Arial", Font.BOLD, 20)</div>
@@ -107103,6 +105834,8 @@ public class Main {
                         <img src="awt2.15.png" alt="Scrollable list of font family names installed on the computer" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 3 Dimension, Point, Rectangle, Insets -->
                 <div class="section-h">3 Dimension, Point, Rectangle, Insets</div>
 
                 <div class="subsection-h">3.1 new Dimension(w, h)</div>
@@ -107973,6 +106706,8 @@ public class Main {
                         <img src="awt3.26.png" alt="Button with large empty space around its text caused by Insets" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 4 Component -->
                 <div class="section-h">4 Component</div>
 
                 <div class="subsection-h">4.1 c.setSize()</div>
@@ -109775,6 +108510,8 @@ public class Main {
                         <img src="awt4.52.png" alt="Label showing the panel size, updated when the window is resized" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 5 Container -->
                 <div class="section-h">5 Container</div>
 
                 <div class="subsection-h">5.1 cont.add(comp)</div>
@@ -110298,6 +109035,8 @@ public class Main {
                         <img src="awt5.15.png" alt="Window with an Add button and several New buttons that appeared after clicking it" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 6 AWT Components -->
                 <div class="section-h">6 AWT Components</div>
 
                 <div class="subsection-h">6.1 new Label()</div>
@@ -112084,6 +110823,8 @@ public class Main {
                         <img src="awt6.52.png" alt="Window with a menu bar showing File, Edit and View" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 7 Graphics -->
                 <div class="section-h">7 Graphics</div>
 
                 <div class="subsection-h">7.1 g.setColor()</div>
@@ -113202,6 +111943,8 @@ public class Main {
                         <img src="awt7.30.png" alt="Yellow image with the text Drawn that was created and then disposed" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 8 Graphics2D -->
                 <div class="section-h">8 Graphics2D</div>
 
                 <div class="subsection-h">8.1 g2.setRenderingHint(KEY_ANTIALIASING)</div>
@@ -114261,6 +113004,8 @@ public class Main {
                         <img src="awt8.25.png" alt="A green circle with the text Hit after clicking inside it" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 9 Stroke and Paint -->
                 <div class="section-h">9 Stroke and Paint</div>
 
                 <div class="subsection-h">9.1 new BasicStroke(width)</div>
@@ -114676,6 +113421,8 @@ public class Main {
                         <img src="awt9.10.png" alt="An oval filled with a repeating orange and blue checker pattern" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 10 FontMetrics -->
                 <div class="section-h">10 FontMetrics</div>
 
                 <div class="subsection-h">10.1 g.getFontMetrics()</div>
@@ -115015,6 +113762,8 @@ public class Main {
                         <img src="awt10.8.png" alt="Text with a red line at the ascent, a blue line at the maximum ascent and both values in pixels" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 11 Image, BufferedImage, ImageIO -->
                 <div class="section-h">11 Image, BufferedImage, ImageIO</div>
 
                 <div class="subsection-h">11.1 Toolkit.getDefaultToolkit().getImage()</div>
@@ -115599,6 +114348,8 @@ public class Main {
                         <img src="awt11.15.png" alt="Message dialog saying the image was saved to out.png" style="max-width:250px;max-height:120px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 12 Cursor -->
                 <div class="section-h">12 Cursor</div>
 
                 <div class="subsection-h">12.1 new Cursor(Cursor.HAND_CURSOR)</div>
@@ -115804,6 +114555,8 @@ public class Main {
                         <img src="awt12.5.png" alt="White panel with the mouse showing a custom red target cursor" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 13 Toolkit -->
                 <div class="section-h">13 Toolkit</div>
 
                 <div class="subsection-h">13.1 Toolkit.getDefaultToolkit()</div>
@@ -116242,6 +114995,8 @@ public class Main {
                         <img src="awt13.12.png" alt="Window with a label at the bottom reading ICONIFIED: true, MAXIMIZED_BOTH: true" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 14 GraphicsEnvironment -->
                 <div class="section-h">14 GraphicsEnvironment</div>
 
                 <div class="subsection-h">14.1 GraphicsEnvironment.getLocalGraphicsEnvironment()</div>
@@ -116670,6 +115425,8 @@ public class Main {
                         <img src="awt14.12.png" alt="Window with a text area listing display modes such as 1920 x 1080 @ 60 Hz and a label at the bottom reading Modes: 24" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 15 Layout Managers -->
                 <div class="section-h">15 Layout Managers</div>
 
                 <div class="subsection-h">15.1 new FlowLayout()</div>
@@ -116687,7 +115444,7 @@ public class Main {
     public static void main(String[] args) {
         Frame f = new Frame("new FlowLayout()");
         f.setLayout(new FlowLayout());
-        for (int i = 1; i <= 8; i++) {
+        for (int i = 1; i &lt;= 8; i++) {
             f.add(new Button("Button " + i));
         }
         f.setSize(400, 300);
@@ -116823,7 +115580,7 @@ public class Main {
     public static void main(String[] args) {
         Frame f = new Frame("new GridLayout(rows, cols)");
         f.setLayout(new GridLayout(2, 3));
-        for (int i = 1; i <= 6; i++) {
+        for (int i = 1; i &lt;= 6; i++) {
             f.add(new Button("" + i));
         }
         f.setSize(400, 300);
@@ -116856,7 +115613,7 @@ public class Main {
     public static void main(String[] args) {
         Frame f = new Frame("new GridLayout(rows, cols, hgap, vgap)");
         f.setLayout(new GridLayout(2, 3, 10, 10));
-        for (int i = 1; i <= 6; i++) {
+        for (int i = 1; i &lt;= 6; i++) {
             f.add(new Button("" + i));
         }
         f.setSize(400, 300);
@@ -117589,6 +116346,8 @@ public class Main {
                         <img src="awt15.24.png" alt="Window with a Name label and a text field placed at the top left corner using spring constraints" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 16 Java 2D Shapes -->
                 <div class="section-h">16 Java 2D Shapes</div>
 
                 <div class="subsection-h">16.1 new Rectangle2D.Double()</div>
@@ -117777,7 +116536,7 @@ public class Main {
                 int[] types = {Arc2D.OPEN, Arc2D.CHORD, Arc2D.PIE};
                 String[] names = {"OPEN", "CHORD", "PIE"};
                 g2.setStroke(new BasicStroke(3));
-                for (int i = 0; i < 3; i++) {
+                for (int i = 0; i &lt; 3; i++) {
                     Arc2D arc = new Arc2D.Double(20 + i * 125, 60, 100, 100, 45, 270, types[i]);
                     g2.setColor(Color.ORANGE);
                     g2.fill(arc);
@@ -118455,7 +117214,7 @@ public class Main {
             public void paint(Graphics g) {
                 Graphics2D g2 = (Graphics2D) g;
                 AffineTransform old = g2.getTransform();
-                for (int i = 0; i < 4; i++) {
+                for (int i = 0; i &lt; 4; i++) {
                     g2.translate(30 + (i % 2) * 190, 15 + (i / 2) * 125);
                     g2.setColor(Color.ORANGE);
                     g2.fill(areas[i]);
@@ -118870,6 +117629,8 @@ public class Main {
                         <img src="awt16.29.png" alt="Window with a small gray rectangle outline and an orange rectangle twice as large placed further from the corner" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 17 Robot -->
                 <div class="section-h">17 Robot</div>
 
                 <div class="subsection-h">17.1 new Robot()</div>
@@ -119050,7 +117811,7 @@ public class Main {
         Frame f = new Frame("r.mouseWheel()");
         Robot r = new Robot();
         StringBuilder sb = new StringBuilder();
-        for (int i = 1; i <= 40; i++) {
+        for (int i = 1; i &lt;= 40; i++) {
             sb.append("Line ").append(i).append("\n");
         }
         TextArea ta = new TextArea(sb.toString(), 10, 30);
@@ -119332,6 +118093,1808 @@ public class Main {
                         <img src="awt17.11.png" alt="Window with a red canvas and a label at the bottom reading Pixel: R=255 G=0 B=0" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
                     </div>
                 </div>
+                <!-- #endregion -->
+                <!-- #region 18 Desktop -->
+                <div class="section-h">18 Desktop</div>
+                <div class="subsection-h">18.1 Desktop.isDesktopSupported()</div>
+                <div class="khmer-line">ពិនិត្យថាតើប្រព័ន្ធបច្ចុប្បន្នគាំទ្រថ្នាក់ Desktop ឬអត់។ ត្រឡប់ true បើគាំទ្រ។ ត្រូវហៅវាជានិច្ចមុនប្រើ Desktop.getDesktop() ដើម្បីជៀសវាង UnsupportedOperationException (ឧ. នៅលើ server ដែលគ្មានអេក្រង់)។ ត្រូវ import java.awt.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean ok = Desktop.isDesktopSupported();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("Desktop.isDesktopSupported()");
+        JLabel label = new JLabel("Desktop supported: " + Desktop.isDesktopSupported(),
+                SwingConstants.CENTER);
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.1.png" alt="Label showing Desktop supported: true" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.2 Desktop.getDesktop()</div>
+                <div class="khmer-line">ទាញយក Desktop object របស់ប្រព័ន្ធ ដែលប្រើដើម្បីបើកគេហទំព័រ ឯកសារ និងកម្មវិធីអ៊ីមែលតាមកម្មវិធីលំនាំដើមរបស់ប្រព័ន្ធ។ វាបោះ UnsupportedOperationException បើ isDesktopSupported() ជា false។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">Desktop d = Desktop.getDesktop();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("Desktop.getDesktop()");
+        JLabel label = new JLabel("", SwingConstants.CENTER);
+        if (Desktop.isDesktopSupported()) {
+            Desktop d = Desktop.getDesktop();
+            label.setText("Got the Desktop: " + d.getClass().getSimpleName());
+        } else {
+            label.setText("Desktop is not supported");
+        }
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.2.png" alt="Label showing that the Desktop object was obtained" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.3 d.browse()</div>
+                <div class="khmer-line">បើកគេហទំព័រក្នុង Browser លំនាំដើមរបស់ប្រព័ន្ធ ដោយប្រើ URI។ វាអាចបោះ IOException បើគ្មាន Browser ហើយ new URI() អាចបោះ URISyntaxException បើ URL មិនត្រឹមត្រូវ។ ត្រូវ import java.net.URI។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">d.browse(new URI("https://example.com"));</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.net.URI;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.browse()");
+        JButton b = new JButton("Program.com");
+        b.addActionListener(e -> {
+            try {
+                Desktop d = Desktop.getDesktop();
+                d.browse(new URI("https://thaleang520.github.io/Programming/")); // opens the default browser
+            } catch (Exception ex) {
+                JOptionPane.showMessageDialog(f, "Cannot open: " + ex.getMessage());
+            }
+        });
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.3.png" alt="The default web browser opened on the example.com page" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.4 d.open()</div>
+                <div class="khmer-line">បើកឯកសារដោយកម្មវិធីលំនាំដើមរបស់ប្រព័ន្ធសម្រាប់ប្រភេទឯកសារនោះ (ឧ. .pdf បើកដោយ PDF reader)។ បោះ IOException បើគ្មានកម្មវិធីសម្រាប់បើក ឬឯកសារមិនមាន។ ត្រូវ import java.io.File។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">d.open(new File("doc.pdf"));</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.io.File;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.open()");
+        JButton b = new JButton("Open doc.pdf");
+        b.addActionListener(e -> {
+            try {
+                Desktop d = Desktop.getDesktop();
+                d.open(new File("doc.pdf")); // opens with the default PDF viewer
+            } catch (Exception ex) {
+                JOptionPane.showMessageDialog(f, "Cannot open: " + ex.getMessage());
+            }
+        });
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.4.png" alt="The file doc.pdf opened in the default PDF viewer" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.5 d.edit()</div>
+                <div class="khmer-line">បើកឯកសារដោយកម្មវិធីកែសម្រួលលំនាំដើមរបស់ប្រព័ន្ធ (ឧ. .txt បើកដោយ Notepad)។ ខុសពី open() ត្រង់វាត្រូវការកម្មវិធីដែលចុះឈ្មោះជា editor ។ វាអាចបោះ UnsupportedOperationException ឬ IOException។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">d.edit(file);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.io.File;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.edit()");
+        File file = new File("notes.txt");
+        JButton b = new JButton("Edit notes.txt");
+        b.addActionListener(e -> {
+            try {
+                Desktop d = Desktop.getDesktop();
+                d.edit(file); // opens in the default editor
+            } catch (Exception ex) {
+                JOptionPane.showMessageDialog(f, "Cannot edit: " + ex.getMessage());
+            }
+        });
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.5.png" alt="The file notes.txt opened in the default text editor" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.6 d.print()</div>
+                <div class="khmer-line">បោះពុម្ពឯកសារដោយប្រើកម្មវិធីលំនាំដើមរបស់ប្រព័ន្ធ និងម៉ាស៊ីនបោះពុម្ពលំនាំដើម។ វាអាចបោះ UnsupportedOperationException បើប្រព័ន្ធមិនគាំទ្រ ឬ IOException បើគ្មានកម្មវិធីបោះពុម្ពសម្រាប់ប្រភេទឯកសារនោះ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">d.print(file);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.io.File;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.print()");
+        File file = new File("notes.txt");
+        JButton b = new JButton("Print notes.txt");
+        b.addActionListener(e -> {
+            try {
+                Desktop d = Desktop.getDesktop();
+                d.print(file); // sends the file to the default printer
+            } catch (Exception ex) {
+                JOptionPane.showMessageDialog(f, "Cannot print: " + ex.getMessage());
+            }
+        });
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.6.png" alt="The system print dialog shown after clicking the Print button" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.7 d.mail()</div>
+                <div class="khmer-line">បើកកម្មវិធីអ៊ីមែលលំនាំដើម ដោយមានអ្នកទទួលដែលបានបំពេញរួច។ ប្រើ URI បែប mailto: ហើយអាចបន្ថែមប្រធានបទដោយ ?subject=... ។ អាចបោះ IOException បើគ្មានកម្មវិធីអ៊ីមែល។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">d.mail(new URI("mailto:a@b.com"));</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.net.URI;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.mail()");
+        JButton b = new JButton("Write an email");
+        b.addActionListener(e -> {
+            try {
+                Desktop d = Desktop.getDesktop();
+                d.mail(new URI("mailto:a@b.com?subject=Hello")); // opens the mail app
+            } catch (Exception ex) {
+                JOptionPane.showMessageDialog(f, "Cannot open mail: " + ex.getMessage());
+            }
+        });
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.7.png" alt="The default mail app opened with a new message addressed to a@b.com" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">18.8 d.isSupported()</div>
+                <div class="khmer-line">ពិនិត្យថាតើសកម្មភាពជាក់លាក់មួយត្រូវបានគាំទ្រឬអត់ ដោយប្រើ Desktop.Action ដូចជា BROWSE, OPEN, EDIT, PRINT និង MAIL។ ត្រឡប់ true បើគាំទ្រ។ គួរពិនិត្យមុនហៅ method នីមួយៗ ព្រោះប្រព័ន្ធខ្លះមិនគាំទ្របានទាំងអស់។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean ok = d.isSupported(Desktop.Action.BROWSE);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("d.isSupported()");
+        JLabel label = new JLabel("", SwingConstants.CENTER);
+        if (Desktop.isDesktopSupported()) {
+            Desktop d = Desktop.getDesktop();
+            label.setText("&lt;html>BROWSE: " + d.isSupported(Desktop.Action.BROWSE)
+                    + "&lt;br>OPEN: " + d.isSupported(Desktop.Action.OPEN)
+                    + "&lt;br>EDIT: " + d.isSupported(Desktop.Action.EDIT)
+                    + "&lt;br>PRINT: " + d.isSupported(Desktop.Action.PRINT)
+                    + "&lt;br>MAIL: " + d.isSupported(Desktop.Action.MAIL) + "&lt;/html>");
+        } else {
+            label.setText("Desktop is not supported");
+        }
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt18.8.png" alt="Label listing true or false for the browse, open, edit, print and mail actions" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+                <!-- #endregion -->
+                <!-- #region 19 SystemTray -->
+                <div class="section-h">19 SystemTray</div>
+
+                <div class="subsection-h">19.1 SystemTray.isSupported()</div>
+                <div class="khmer-line">ពិនិត្យថាតើប្រព័ន្ធប្រតិបត្តិការបច្ចុប្បន្នគាំទ្រ System Tray (តំបន់ជូនដំណឹងក្បែរនាឡិកា) ឬអត់។ ត្រឡប់ true បើគាំទ្រ។ ត្រូវពិនិត្យជានិច្ចមុនប្រើ SystemTray.getSystemTray() ព្រោះបើមិនគាំទ្រ វានឹងបោះ UnsupportedOperationException។ ត្រូវ import java.awt.*។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">boolean ok = SystemTray.isSupported();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("SystemTray.isSupported()");
+        JLabel label = new JLabel("SystemTray supported: " + SystemTray.isSupported(),
+                SwingConstants.CENTER);
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.1.png" alt="Label showing SystemTray supported: true" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.2 SystemTray.getSystemTray()</div>
+                <div class="khmer-line">ទាញយក SystemTray របស់ប្រព័ន្ធ ដែលប្រើដើម្បីបន្ថែម ឬលុប TrayIcon ។ មាន SystemTray តែមួយសម្រាប់កម្មវិធីនីមួយៗ។ វាបោះ UnsupportedOperationException បើ isSupported() ជា false។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">SystemTray tray = SystemTray.getSystemTray();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("SystemTray.getSystemTray()");
+        JLabel label = new JLabel("", SwingConstants.CENTER);
+        if (SystemTray.isSupported()) {
+            SystemTray tray = SystemTray.getSystemTray();
+            Dimension size = tray.getTrayIconSize(); // size the tray wants for its icons
+            label.setText("Tray icon size: " + size.width + " x " + size.height);
+        } else {
+            label.setText("SystemTray is not supported");
+        }
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.2.png" alt="Label showing the icon size used by the system tray" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.3 new TrayIcon(image, "tooltip", popupMenu)</div>
+                <div class="khmer-line">បង្កើត TrayIcon ដែលមានរូបភាព (image) អក្សរណែនាំ (tooltip) ដែលលេចឡើងពេលដាក់ mouse លើ និង PopupMenu ដែលលេចឡើងពេលចុចខាងស្តាំ។ Parameter ទីពីរ និងទីបីអាចជា null។ PopupMenu នៅទីនេះជា java.awt.PopupMenu មិនមែន JPopupMenu ទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">TrayIcon icon = new TrayIcon(image, "tooltip", popupMenu);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.image.BufferedImage;
+public class Main {
+    public static void main(String[] args) throws AWTException {
+        if (!SystemTray.isSupported()) return;
+        BufferedImage image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = image.createGraphics(); // a small blue dot as the icon
+        g2.setColor(Color.BLUE);
+        g2.fillOval(0, 0, 15, 15);
+        g2.dispose();
+        PopupMenu popupMenu = new PopupMenu();
+        MenuItem exit = new MenuItem("Exit");
+        exit.addActionListener(e -> System.exit(0));
+        popupMenu.add(exit);
+        TrayIcon icon = new TrayIcon(image, "My tooltip", popupMenu);
+        SystemTray.getSystemTray().add(icon); // right-click the icon to see the menu
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.3.png" alt="Tray icon with a tooltip and a right-click menu containing Exit" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.4 tray.add()</div>
+                <div class="khmer-line">បន្ថែម TrayIcon ទៅក្នុង System Tray ដើម្បីឲ្យបង្ហាញ។ វាអាចបោះ AWTException បើប្រព័ន្ធមិនអាចបន្ថែមបាន។ បន្ទាប់ពីបន្ថែមរួច កម្មវិធីនឹងនៅដំណើរការបន្ត ទោះបើគ្មានបង្អួចក៏ដោយ រហូតដល់ remove() ឬ System.exit()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">tray.add(icon);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.awt.image.BufferedImage;
+public class Main {
+    public static void main(String[] args) {
+        JFrame f = new JFrame("tray.add()");
+        JLabel label = new JLabel("", SwingConstants.CENTER);
+        if (SystemTray.isSupported()) {
+            BufferedImage image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
+            Graphics2D g2 = image.createGraphics();
+            g2.setColor(Color.RED);
+            g2.fillOval(0, 0, 15, 15);
+            g2.dispose();
+            TrayIcon icon = new TrayIcon(image, "Added icon");
+            try {
+                SystemTray.getSystemTray().add(icon); // the icon now appears in the tray
+                label.setText("Icon added to the tray");
+            } catch (AWTException e) {
+                label.setText("Cannot add: " + e.getMessage());
+            }
+        } else {
+            label.setText("SystemTray is not supported");
+        }
+        f.add(label);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.4.png" alt="A red icon shown in the system tray next to the clock" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.5 tray.remove()</div>
+                <div class="khmer-line">លុប TrayIcon ចេញពី System Tray។ គួរហៅវាមុនបិទកម្មវិធី ដើម្បីកុំឲ្យ icon នៅសល់ក្នុង tray (ជាពិសេសនៅលើ Windows)។ បើ icon មិនមែនជារបស់ tray នេះ វាមិនធ្វើអ្វីទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">tray.remove(icon);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import javax.swing.*;
+import java.awt.*;
+import java.awt.image.BufferedImage;
+public class Main {
+    public static void main(String[] args) throws AWTException {
+        if (!SystemTray.isSupported()) return;
+        JFrame f = new JFrame("tray.remove()");
+        BufferedImage image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = image.createGraphics();
+        g2.setColor(Color.GREEN.darker());
+        g2.fillOval(0, 0, 15, 15);
+        g2.dispose();
+        SystemTray tray = SystemTray.getSystemTray();
+        TrayIcon icon = new TrayIcon(image, "Temporary icon");
+        tray.add(icon);
+        JButton b = new JButton("Remove tray icon");
+        b.addActionListener(e -> tray.remove(icon)); // the icon disappears
+        JPanel p = new JPanel();
+        p.add(b);
+        f.add(p);
+        f.setSize(400, 300);
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.5.png" alt="Window with a button that removes the green icon from the system tray" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.6 icon.displayMessage()</div>
+                <div class="khmer-line">បង្ហាញសារជូនដំណឹង (notification bubble) ពី TrayIcon ដែលមានចំណងជើង និងអក្សរ។ MessageType កំណត់រូបតំណាង៖ INFO, WARNING, ERROR ឬ NONE។ TrayIcon ត្រូវតែត្រូវបានបន្ថែមទៅ tray ជាមុន ហើយរបៀបបង្ហាញអាចខុសគ្នាតាមប្រព័ន្ធ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">icon.displayMessage("Title", "text", TrayIcon.MessageType.INFO);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.image.BufferedImage;
+public class Main {
+    public static void main(String[] args) throws AWTException {
+        if (!SystemTray.isSupported()) return;
+        BufferedImage image = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = image.createGraphics();
+        g2.setColor(Color.ORANGE);
+        g2.fillOval(0, 0, 15, 15);
+        g2.dispose();
+        TrayIcon icon = new TrayIcon(image, "Notifier");
+        SystemTray.getSystemTray().add(icon); // add it first, then show the message
+        icon.displayMessage("Title", "Hello from the tray!", TrayIcon.MessageType.INFO);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.6.png" alt="Notification bubble with the title Title and the text Hello from the tray" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">19.7 icon.setImageAutoSize()</div>
+                <div class="khmer-line">បើ true រូបភាពនឹងត្រូវបានបង្រួម ឬពង្រីកដោយស្វ័យប្រវត្តិឲ្យសមនឹងទំហំ icon របស់ tray។ បើ false (លំនាំដើម) រូបភាពត្រូវបានគូរតាមទំហំដើម ដែលអាចត្រូវបានកាត់ ឬមើលទៅតូចពេក។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">icon.setImageAutoSize(true);</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.image.BufferedImage;
+public class Main {
+    public static void main(String[] args) throws AWTException {
+        if (!SystemTray.isSupported()) return;
+        BufferedImage image = new BufferedImage(64, 64, BufferedImage.TYPE_INT_ARGB); // large image
+        Graphics2D g2 = image.createGraphics();
+        g2.setColor(Color.MAGENTA);
+        g2.fillOval(0, 0, 63, 63);
+        g2.setColor(Color.WHITE);
+        g2.fillOval(20, 20, 24, 24);
+        g2.dispose();
+        TrayIcon icon = new TrayIcon(image, "Auto-sized icon");
+        icon.setImageAutoSize(true); // scaled to fit the tray instead of being cropped
+        SystemTray.getSystemTray().add(icon);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt19.7.png" alt="A large magenta icon scaled down to fit neatly in the system tray" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+                <!-- #endregion -->
+                <!-- #region 20 MouseInfo -->
+                <div class="section-h">20 MouseInfo</div>
+
+                <div class="subsection-h">20.1 MouseInfo.getPointerInfo().getLocation()</div>
+                <div class="khmer-line">return Point ដែលជាទីតាំងបច្ចុប្បន្នរបស់ mouse លើអេក្រង់ជា screen coordinates (មិនទាក់ទងនឹង window ឬ component ទេ)។ getPointerInfo() return PointerInfo ហើយ getLocation() return Point ដែលមាន field x និង y។ ខុសពី e.getX() របស់ MouseEvent ដែលជាទីតាំងក្នុង component។ ប្រើបាន ទោះ mouse នៅខាងក្រៅ window ក៏ដោយ។ throw HeadlessException បើប្រព័ន្ធគ្មានអេក្រង់ (headless)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">MouseInfo.getPointerInfo().getLocation(); // Point of the mouse on screen</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("MouseInfo.getPointerInfo().getLocation()");
+        Button b = new Button("Get mouse position");
+        Label result = new Label("Click the button");
+        b.addActionListener(e -> {
+            Point p = MouseInfo.getPointerInfo().getLocation();
+            result.setText("Mouse on screen: " + p.x + ", " + p.y);
+        });
+        f.add(b, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt20.1.png" alt="Window with a Get mouse position button at the top and a label at the bottom reading Mouse on screen: 812, 318" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">20.2 MouseInfo.getNumberOfButtons()</div>
+                <div class="khmer-line">return ចំនួនប៊ូតុងរបស់ mouse (int)។ return -1 បើប្រព័ន្ធគ្មាន mouse។ ចំនួននេះអាចរាប់ទាំងប៊ូតុងចំហៀង ហើយខុសគ្នាតាមប្រព័ន្ធ។ ប្រើជាមួយ MouseEvent.BUTTON1, BUTTON2, BUTTON3 ដើម្បីដឹងថាប៊ូតុងណាប្រើបាន។ throw HeadlessException បើ headless។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">MouseInfo.getNumberOfButtons();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("MouseInfo.getNumberOfButtons()");
+        int n = MouseInfo.getNumberOfButtons();
+        Label result = new Label("Mouse buttons: " + n);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt20.2.png" alt="Window with a label at the bottom reading Mouse buttons: 5" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <!-- #endregion -->
+                <!-- #region 21 EventQueue -->
+                <div class="section-h">21 EventQueue</div>
+
+                <div class="subsection-h">21.1 EventQueue.invokeLater()</div>
+                <div class="khmer-line">ដាក់ Runnable ក្នុងជួរ event ដើម្បីឱ្យដំណើរការនៅលើ Event Dispatch Thread (EDT) ជាមួយ UI។ method នេះ return ភ្លាមៗ (asynchronous) មិនរង់ចាំឱ្យកូដរត់រួចទេ។ ប្រើជាធម្មតាដើម្បីបង្កើត និងកែ UI ក្នុង thread ត្រឹមត្រូវ ជាពិសេសពី thread ផ្សេង។ ក្នុង Swing ប្រើ SwingUtilities.invokeLater() ដែលដូចគ្នា។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EventQueue.invokeLater(() -> { ... });</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        EventQueue.invokeLater(() -> {
+            Frame f = new Frame("EventQueue.invokeLater()");
+            Label result = new Label("Frame created on the EDT: "
+                    + EventQueue.isDispatchThread());
+            f.add(result, BorderLayout.SOUTH);
+            f.setSize(400, 300);
+            f.addWindowListener(new WindowAdapter() {
+                public void windowClosing(WindowEvent e) { System.exit(0); }
+            });
+            f.setLocationRelativeTo(null);
+            f.setVisible(true);
+        });
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt21.1.png" alt="Window with a label at the bottom reading Frame created on the EDT: true" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">21.2 EventQueue.invokeAndWait()</div>
+                <div class="khmer-line">ដូច invokeLater() ដែរ ប៉ុន្តែ thread ដែលហៅ ត្រូវរង់ចាំរហូតដល់កូដរត់រួចលើ EDT ទើបបន្ត (synchronous)។ throw InterruptedException និង InvocationTargetException ដូច្នេះត្រូវ try/catch ឬ throws។ ហាមហៅពី EDT ខ្លួនឯង (ឧទាហរណ៍ ក្នុង listener) ព្រោះនឹង throw Error ដោយសារ deadlock។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EventQueue.invokeAndWait(() -> { ... });</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) throws Exception {
+        Frame f = new Frame("EventQueue.invokeAndWait()");
+        Label result = new Label("Waiting...");
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+
+        EventQueue.invokeAndWait(() -> result.setText("Updated on the EDT, main waited"));
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt21.2.png" alt="Window with a label at the bottom reading Updated on the EDT, main waited" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">21.3 EventQueue.isDispatchThread()</div>
+                <div class="khmer-line">return boolean៖ true បើ thread បច្ចុប្បន្នគឺ Event Dispatch Thread (EDT) ហើយ false បើមិនមែន។ កូដក្នុង main() គឺ false ចំណែក listener (ឧទាហរណ៍ ActionListener) និងកូដក្នុង invokeLater() គឺ true។ ប្រើដើម្បីពិនិត្យថាកំពុងកែ UI ក្នុង thread ត្រឹមត្រូវឬអត់។ ក្នុង Swing ប្រើ SwingUtilities.isEventDispatchThread() ដែលដូចគ្នា។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">EventQueue.isDispatchThread();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("EventQueue.isDispatchThread()");
+        boolean inMain = EventQueue.isDispatchThread();
+        Button b = new Button("Check in listener");
+        Label result = new Label("main: " + inMain);
+        b.addActionListener(e -> result.setText("main: " + inMain
+                + ", listener: " + EventQueue.isDispatchThread()));
+        f.add(b, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt21.3.png" alt="Window with a Check in listener button at the top and a label at the bottom reading main: false, listener: true after clicking" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+                <!-- #endregion -->
+                <!-- #region 22 Event Listeners -->
+                <div class="section-h">22 Event Listeners</div>
+
+                <div class="subsection-h">22.1 new ActionListener()</div>
+                <div class="khmer-line">ActionListener ជា interface ដែលមាន method តែមួយគឺ actionPerformed(ActionEvent e) ហៅពេលអ្នកប្រើចុច Button, ចុច Enter ក្នុង TextField ឬជ្រើស MenuItem។ ត្រូវ import java.awt.event.*។ ត្រូវ implement method ឱ្យគ្រប់ (មិនមាន Adapter ទេ)។ ប្រើជាមួយ addActionListener()។ ដោយសារមាន method តែមួយ ក៏អាចសរសេរជា lambda បាន (e -> ...)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new ActionListener() { public void actionPerformed(ActionEvent e) {} }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new ActionListener()");
+        Button b = new Button("Click me");
+        Label result = new Label("Not clicked yet");
+        b.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                result.setText("actionPerformed called");
+            }
+        });
+        f.add(b, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.1.png" alt="Window with a Click me button at the top and a label at the bottom reading actionPerformed called" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.2 new MouseAdapter()</div>
+                <div class="khmer-line">MouseAdapter ជា class ដែល implement MouseListener ដោយមាន method ទទេរួចជាស្រេច ដូច្នេះ override តែ method ដែលត្រូវការ។ mouseClicked (press ហើយ release ត្រង់កន្លែងដដែល), mousePressed (សង្កត់), mouseReleased (លែង), mouseEntered (cursor ចូលក្នុង component) និង mouseExited (cursor ចេញ)។ ប្រើជាមួយ addMouseListener()។ ពេលចុចមួយដង លំដាប់គឺ mousePressed, mouseReleased រួច mouseClicked។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new MouseAdapter() { mouseClicked mousePressed mouseReleased mouseEntered mouseExited }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new MouseAdapter()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Move or click inside the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e)  { result.setText("mouseClicked"); }
+            public void mousePressed(MouseEvent e)  { result.setText("mousePressed"); }
+            public void mouseReleased(MouseEvent e) { result.setText("mouseReleased"); }
+            public void mouseEntered(MouseEvent e)  { result.setText("mouseEntered"); }
+            public void mouseExited(MouseEvent e)   { result.setText("mouseExited"); }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.2.png" alt="Window with a gray panel and a label at the bottom reading mouseClicked after clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.3 new MouseMotionAdapter()</div>
+                <div class="khmer-line">MouseMotionAdapter ជា class ដែល implement MouseMotionListener ដោយមាន method ទទេ។ mouseMoved (រើ mouse ដោយមិនសង្កត់ប៊ូតុង) និង mouseDragged (រើ mouse ពេលកំពុងសង្កត់ប៊ូតុង)។ ប្រើជាមួយ addMouseMotionListener() (មិនមែន addMouseListener ទេ)។ event ត្រូវបានបាញ់ច្រើនដងជាប់គ្នា ពេល mouse កំពុងរើ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new MouseMotionAdapter() { mouseMoved mouseDragged }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new MouseMotionAdapter()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Move or drag inside the gray panel");
+        p.addMouseMotionListener(new MouseMotionAdapter() {
+            public void mouseMoved(MouseEvent e) {
+                result.setText("mouseMoved: " + e.getX() + ", " + e.getY());
+            }
+            public void mouseDragged(MouseEvent e) {
+                result.setText("mouseDragged: " + e.getX() + ", " + e.getY());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.3.png" alt="Window with a gray panel and a label at the bottom reading mouseDragged: 210, 95 while dragging" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.4 new MouseWheelListener()</div>
+                <div class="khmer-line">MouseWheelListener ជា interface ដែលមាន method តែមួយគឺ mouseWheelMoved(MouseWheelEvent e) ហៅពេលរំកិល wheel របស់ mouse។ ប្រើ e.getWheelRotation() ដើម្បីដឹងទិស៖ អវិជ្ជមាន = រំកិលឡើងលើ, វិជ្ជមាន = រំកិលចុះក្រោម។ ប្រើជាមួយ addMouseWheelListener()។ ត្រូវ implement method ខ្លួនឯង (គ្មាន Adapter)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new MouseWheelListener() { mouseWheelMoved }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new MouseWheelListener()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Scroll the wheel over the gray panel");
+        int[] total = {0};
+        p.addMouseWheelListener(new MouseWheelListener() {
+            public void mouseWheelMoved(MouseWheelEvent e) {
+                total[0] += e.getWheelRotation();
+                result.setText("Rotation: " + e.getWheelRotation() + ", total: " + total[0]);
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.4.png" alt="Window with a gray panel and a label at the bottom reading Rotation: 1, total: 3 after scrolling the wheel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.5 new KeyAdapter()</div>
+                <div class="khmer-line">KeyAdapter ជា class ដែល implement KeyListener ដោយមាន method ទទេ។ keyPressed (សង្កត់គ្រាប់ចុច, ប្រើ getKeyCode()), keyReleased (លែង) និង keyTyped (បានវាយតួអក្សរមួយ, ប្រើ getKeyChar(); មិនបាញ់សម្រាប់ Shift, Ctrl, ព្រួញ...)។ component ត្រូវមាន focus ទើបទទួល event។ ប្រើជាមួយ addKeyListener()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new KeyAdapter() { keyPressed keyReleased keyTyped }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new KeyAdapter()");
+        TextField tf = new TextField(20);
+        TextArea log = new TextArea("", 8, 30);
+        log.setEditable(false);
+        tf.addKeyListener(new KeyAdapter() {
+            public void keyPressed(KeyEvent e) {
+                log.append("keyPressed: " + KeyEvent.getKeyText(e.getKeyCode()) + "\n");
+            }
+            public void keyReleased(KeyEvent e) {
+                log.append("keyReleased: " + KeyEvent.getKeyText(e.getKeyCode()) + "\n");
+            }
+            public void keyTyped(KeyEvent e) {
+                log.append("keyTyped: " + e.getKeyChar() + "\n");
+            }
+        });
+        f.add(tf, BorderLayout.NORTH);
+        f.add(log, BorderLayout.CENTER);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.5.png" alt="Window with a text field containing ab and a log area listing keyPressed, keyTyped and keyReleased lines for A and B" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.6 new WindowAdapter()</div>
+                <div class="khmer-line">WindowAdapter ជា class ដែល implement WindowListener ដោយមាន method ទទេ។ windowClosing (អ្នកប្រើចុចប៊ូតុងបិទ X ជាកន្លែងហៅ System.exit(0) ឬ dispose()), windowOpened (បង្ហាញលើកដំបូង), windowClosed (បន្ទាប់ពី dispose()), windowIconified (បង្រួមទៅ taskbar) និង windowActivated (ក្លាយជា window សកម្ម)។ ក៏មាន windowDeiconified និង windowDeactivated។ ប្រើជាមួយ f.addWindowListener()។ បើគ្មាន windowClosing ទេ Frame នឹងមិនបិទពេលចុច X។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new WindowAdapter() { windowClosing windowOpened windowClosed windowIconified windowActivated }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new WindowAdapter()");
+        TextArea log = new TextArea("", 8, 30);
+        log.setEditable(false);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowOpened(WindowEvent e)    { log.append("windowOpened\n"); }
+            public void windowActivated(WindowEvent e) { log.append("windowActivated\n"); }
+            public void windowIconified(WindowEvent e) { log.append("windowIconified\n"); }
+            public void windowClosing(WindowEvent e) {
+                System.out.println("windowClosing");
+                f.dispose();
+            }
+            public void windowClosed(WindowEvent e) {
+                System.out.println("windowClosed");
+            }
+        });
+        f.add(log, BorderLayout.CENTER);
+        f.setSize(400, 300);
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.6.png" alt="Window with a log area listing windowOpened, windowActivated, windowIconified and windowActivated" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.7 new FocusAdapter()</div>
+                <div class="khmer-line">FocusAdapter ជា class ដែល implement FocusListener ដោយមាន method ទទេ។ focusGained (component ទទួលបាន focus) និង focusLost (បាត់ focus ដូចជាពេលចុច Tab ឬចុច component ផ្សេង)។ ប្រើជាមួយ addFocusListener()។ e.getSource() ប្រាប់ថា component ណា។ ប្រើសម្រាប់ពិនិត្យទិន្នន័យពេលចាកចេញពី TextField។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new FocusAdapter() { focusGained focusLost }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new FocusAdapter()");
+        Panel top = new Panel();
+        TextField tf1 = new TextField(10);
+        TextField tf2 = new TextField(10);
+        tf1.setName("Name field");
+        tf2.setName("Email field");
+        Label result = new Label("Press Tab to move focus");
+        FocusAdapter fa = new FocusAdapter() {
+            public void focusGained(FocusEvent e) {
+                result.setText("focusGained: " + ((Component) e.getSource()).getName());
+            }
+            public void focusLost(FocusEvent e) {
+                result.setText("focusLost: " + ((Component) e.getSource()).getName());
+            }
+        };
+        tf1.addFocusListener(fa);
+        tf2.addFocusListener(fa);
+        top.add(tf1);
+        top.add(tf2);
+        f.add(top, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.7.png" alt="Window with two text fields at the top and a label at the bottom reading focusGained: Email field" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.8 new ComponentAdapter()</div>
+                <div class="khmer-line">ComponentAdapter ជា class ដែល implement ComponentListener ដោយមាន method ទទេ។ componentResized (ប្តូរទំហំ), componentMoved (ប្តូរទីតាំង), componentShown (setVisible(true)) និង componentHidden (setVisible(false))។ ប្រើជាមួយ addComponentListener()។ ប្រើ component ផ្ទាល់ ឬ e.getComponent() ដើម្បីអានទំហំ និងទីតាំងថ្មី។ componentShown និង componentHidden បាញ់ពេល visible ប្តូរ មិនមែនពេល layout រៀបឡើងវិញទេ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new ComponentAdapter() { componentResized componentMoved componentShown componentHidden }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new ComponentAdapter()");
+        TextArea log = new TextArea("", 8, 30);
+        log.setEditable(false);
+        Panel box = new Panel();
+        box.setBackground(Color.ORANGE);
+        box.add(new Label("Box"));
+        Button toggle = new Button("Show / hide box");
+        toggle.addActionListener(e -> box.setVisible(!box.isVisible()));
+        box.addComponentListener(new ComponentAdapter() {
+            public void componentShown(ComponentEvent e)  { log.append("componentShown\n"); }
+            public void componentHidden(ComponentEvent e) { log.append("componentHidden\n"); }
+        });
+        f.addComponentListener(new ComponentAdapter() {
+            public void componentResized(ComponentEvent e) {
+                log.append("componentResized: " + f.getWidth() + " x " + f.getHeight() + "\n");
+            }
+            public void componentMoved(ComponentEvent e) {
+                log.append("componentMoved: " + f.getX() + ", " + f.getY() + "\n");
+            }
+        });
+        Panel top = new Panel();
+        top.add(toggle);
+        top.add(box);
+        f.add(top, BorderLayout.NORTH);
+        f.add(log, BorderLayout.CENTER);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.8.png" alt="Window with a Show / hide box button, an orange box and a log area listing componentResized, componentHidden and componentShown lines" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.9 new ItemListener()</div>
+                <div class="khmer-line">ItemListener ជា interface ដែលមាន method តែមួយ itemStateChanged(ItemEvent e) ហៅពេលជម្រើសប្តូរក្នុង Checkbox, Choice, List និង CheckboxMenuItem។ e.getItem() return item (String អត្ថបទ) ហើយ e.getStateChange() return ItemEvent.SELECTED ឬ ItemEvent.DESELECTED។ ប្រើជាមួយ addItemListener()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new ItemListener() { itemStateChanged }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new ItemListener()");
+        Panel top = new Panel();
+        Checkbox cb = new Checkbox("Option");
+        Choice ch = new Choice();
+        ch.add("Apple");
+        ch.add("Banana");
+        Label result = new Label("Change the checkbox or the choice");
+        ItemListener il = new ItemListener() {
+            public void itemStateChanged(ItemEvent e) {
+                String state = e.getStateChange() == ItemEvent.SELECTED
+                        ? "SELECTED" : "DESELECTED";
+                result.setText("Item: " + e.getItem() + ", " + state);
+            }
+        };
+        cb.addItemListener(il);
+        ch.addItemListener(il);
+        top.add(cb);
+        top.add(ch);
+        f.add(top, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.9.png" alt="Window with a checked checkbox and a dropdown at the top and a label at the bottom reading Item: Option, SELECTED" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.10 new TextListener()</div>
+                <div class="khmer-line">TextListener ជា interface ដែលមាន method តែមួយ textValueChanged(TextEvent e) ហៅរាល់ពេលអត្ថបទក្នុង TextField ឬ TextArea ប្តូរ (រាល់តួអក្សរដែលវាយ ឬលុប ព្រមទាំងពេល setText())។ ប្រើជាមួយ addTextListener()។ TextEvent មិនមានអត្ថបទទេ ត្រូវប្រើ tf.getText()។ ជា class របស់ AWT (មិនមានក្នុង Swing)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">new TextListener() { textValueChanged }</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("new TextListener()");
+        TextField tf = new TextField(20);
+        Label result = new Label("Type something");
+        tf.addTextListener(new TextListener() {
+            public void textValueChanged(TextEvent e) {
+                result.setText("Text: " + tf.getText());
+            }
+        });
+        f.add(tf, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.10.png" alt="Window with a text field containing Hello and a label at the bottom reading Text: Hello" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.11 e.getX()</div>
+                <div class="khmer-line">return ទីតាំងផ្ដេក x (int) របស់ mouse ជា pixel ទាក់ទងនឹងជ្រុងខាងលើឆ្វេងនៃ component ដែលទទួល event (មិនមែនអេក្រង់ទេ)។ ប្រើបានក្នុង MouseEvent ទាំងអស់។ សម្រាប់ទីតាំងលើអេក្រង់ ប្រើ e.getXOnScreen()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getX();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getX()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click inside the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("x = " + e.getX());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.11.png" alt="Window with a gray panel and a label at the bottom reading x = 215 after clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.12 e.getY()</div>
+                <div class="khmer-line">return ទីតាំងបញ្ឈរ y (int) របស់ mouse ជា pixel ទាក់ទងនឹងជ្រុងខាងលើឆ្វេងនៃ component ដែលទទួល event។ y កើនឡើងទៅខាងក្រោម។ សម្រាប់ទីតាំងលើអេក្រង់ ប្រើ e.getYOnScreen()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getY();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getY()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click inside the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("y = " + e.getY());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.12.png" alt="Window with a gray panel and a label at the bottom reading y = 120 after clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.13 e.getPoint()</div>
+                <div class="khmer-line">return Point ដែលមាន x និង y ក្នុងពេលតែមួយ ដូចគ្នានឹង new Point(e.getX(), e.getY())។ ទីតាំងទាក់ទងនឹង component។ ងាយស្រួលពេលរក្សាទុក ឬបញ្ជូនទីតាំងទៅ method ផ្សេង។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getPoint();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getPoint()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click inside the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                Point pt = e.getPoint();
+                result.setText("Point: " + pt.x + ", " + pt.y);
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.13.png" alt="Window with a gray panel and a label at the bottom reading Point: 215, 120 after clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.14 e.getButton()</div>
+                <div class="khmer-line">return ប៊ូតុងដែលបានប្តូរស្ថានភាព៖ MouseEvent.BUTTON1 (ឆ្វេង), BUTTON2 (កណ្តាល), BUTTON3 (ស្តាំ) ឬ NOBUTTON (0) ពេល event គ្មានប៊ូតុង ដូចជា mouseMoved។ ប្រើក្នុង mouseClicked, mousePressed និង mouseReleased។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getButton();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getButton()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click with any mouse button");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                String name = e.getButton() == MouseEvent.BUTTON1 ? "left"
+                        : e.getButton() == MouseEvent.BUTTON2 ? "middle"
+                        : e.getButton() == MouseEvent.BUTTON3 ? "right" : "other";
+                result.setText("Button: " + e.getButton() + " (" + name + ")");
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.14.png" alt="Window with a gray panel and a label at the bottom reading Button: 3 (right) after right-clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.15 e.getClickCount()</div>
+                <div class="khmer-line">return ចំនួន click ជាប់ៗគ្នាក្នុងរយៈពេលខ្លីមួយ (1 = click តែមួយ, 2 = double-click, 3 = triple-click)។ ប្រើក្នុង mouseClicked ឬ mousePressed។ ចន្លោះពេលរវាង click អាស្រ័យលើការកំណត់របស់ប្រព័ន្ធ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getClickCount();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getClickCount()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click or double-click the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("Clicks: " + e.getClickCount());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.15.png" alt="Window with a gray panel and a label at the bottom reading Clicks: 2 after double-clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.16 e.getSource()</div>
+                <div class="khmer-line">return Object ដែលជា component បាញ់ event (ឧទាហរណ៍ Button ដែលត្រូវបានចុច)។ ត្រូវ cast ទៅប្រភេទត្រឹមត្រូវ (Button) ទើបប្រើ method របស់វាបាន។ មានប្រយោជន៍ពេល listener តែមួយប្រើជាមួយ component ច្រើន។ ប្រើបានក្នុង event គ្រប់ប្រភេទ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getSource();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getSource()");
+        Panel top = new Panel();
+        Button a = new Button("Apple");
+        Button b = new Button("Banana");
+        Label result = new Label("Click a button");
+        ActionListener al = e -> {
+            Button clicked = (Button) e.getSource();
+            result.setText("Source: " + clicked.getLabel());
+        };
+        a.addActionListener(al);
+        b.addActionListener(al);
+        top.add(a);
+        top.add(b);
+        f.add(top, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.16.png" alt="Window with Apple and Banana buttons at the top and a label at the bottom reading Source: Banana" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.17 e.isShiftDown()</div>
+                <div class="khmer-line">return boolean៖ true បើ Shift កំពុងត្រូវបានសង្កត់ ពេល event កើតឡើង។ ប្រើបានក្នុង MouseEvent និង KeyEvent។ ឧទាហរណ៍ Shift+click សម្រាប់ជ្រើសរើសជាជួរ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.isShiftDown();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.isShiftDown()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click the panel, with or without Shift");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("isShiftDown: " + e.isShiftDown());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.17.png" alt="Window with a gray panel and a label at the bottom reading isShiftDown: true after Shift-clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.18 e.isControlDown()</div>
+                <div class="khmer-line">return boolean៖ true បើ Ctrl កំពុងត្រូវបានសង្កត់ ពេល event កើតឡើង។ ឧទាហរណ៍ Ctrl+click សម្រាប់ជ្រើសរើសបន្ថែម។ លើ macOS Ctrl+click ត្រូវបានចាត់ទុកជា right-click ហើយគ្រាប់ Command ត្រូវប្រើ isMetaDown()។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.isControlDown();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.isControlDown()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click the panel, with or without Ctrl");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("isControlDown: " + e.isControlDown());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.18.png" alt="Window with a gray panel and a label at the bottom reading isControlDown: true after Ctrl-clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.19 e.isAltDown()</div>
+                <div class="khmer-line">return boolean៖ true បើ Alt កំពុងត្រូវបានសង្កត់ ពេល event កើតឡើង។ ប្រើបានក្នុង MouseEvent និង KeyEvent។ លើ Linux ប្រព័ន្ធខ្លះចាប់យក Alt+click សម្រាប់អូស window ដូច្នេះ event អាចមិនមកដល់ program។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.isAltDown();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.isAltDown()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        Label result = new Label("Click the panel, with or without Alt");
+        p.addMouseListener(new MouseAdapter() {
+            public void mouseClicked(MouseEvent e) {
+                result.setText("isAltDown: " + e.isAltDown());
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.19.png" alt="Window with a gray panel and a label at the bottom reading isAltDown: true after Alt-clicking the panel" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.20 e.isPopupTrigger()</div>
+                <div class="khmer-line">return boolean៖ true បើ event នេះគឺជាការស្នើ popup menu (ជាទូទៅ right-click) តាមប្រព័ន្ធប្រតិបត្តិការ។ លើ Windows និង Linux វាបាញ់ពេល mouseReleased ចំណែកលើ macOS ពេល mousePressed ដូច្នេះត្រូវពិនិត្យទាំងពីរ។ ប្រើជាមួយ PopupMenu.show(component, x, y)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.isPopupTrigger();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.isPopupTrigger()");
+        Panel p = new Panel();
+        p.setBackground(Color.LIGHT_GRAY);
+        PopupMenu pm = new PopupMenu();
+        pm.add(new MenuItem("Copy"));
+        pm.add(new MenuItem("Paste"));
+        p.add(pm);
+        Label result = new Label("Right-click the gray panel");
+        p.addMouseListener(new MouseAdapter() {
+            public void mousePressed(MouseEvent e)  { check(e); }
+            public void mouseReleased(MouseEvent e) { check(e); }
+            void check(MouseEvent e) {
+                if (e.isPopupTrigger()) {
+                    result.setText("isPopupTrigger: true");
+                    pm.show(p, e.getX(), e.getY());
+                }
+            }
+        });
+        f.add(p, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.20.png" alt="Window with a gray panel showing a popup menu with Copy and Paste and a label at the bottom reading isPopupTrigger: true" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.21 e.getKeyCode()</div>
+                <div class="khmer-line">return កូដរបស់គ្រាប់ចុច (int) ដូចជា KeyEvent.VK_A ឬ VK_ENTER ដែលមិនអាស្រ័យលើ Shift (a និង A ជា VK_A ដូចគ្នា)។ ប្រើក្នុង keyPressed និង keyReleased។ ក្នុង keyTyped វា return VK_UNDEFINED (0) ដូច្នេះមិនអាចប្រើបានទេ។ ប្រើ KeyEvent.getKeyText(code) ដើម្បីបម្លែងជាឈ្មោះ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getKeyCode();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getKeyCode()");
+        TextField tf = new TextField(20);
+        Label result = new Label("Type a key in the text field");
+        tf.addKeyListener(new KeyAdapter() {
+            public void keyPressed(KeyEvent e) {
+                result.setText("keyCode: " + e.getKeyCode()
+                        + " (" + KeyEvent.getKeyText(e.getKeyCode()) + ")");
+            }
+        });
+        f.add(tf, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.21.png" alt="Window with a text field containing a and a label at the bottom reading keyCode: 65 (A)" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.22 e.getKeyChar()</div>
+                <div class="khmer-line">return char ដែលបានវាយ (ឧទាហរណ៍ 'a' ឬ 'A' តាម Shift)។ ប្រើក្នុង keyTyped។ សម្រាប់គ្រាប់ចុចដែលមិនមែនតួអក្សរ (ព្រួញ, F1, Shift) វា return KeyEvent.CHAR_UNDEFINED ដូច្នេះ keyTyped មិនបាញ់សម្រាប់គ្រាប់ទាំងនោះ។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getKeyChar();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getKeyChar()");
+        TextField tf = new TextField(20);
+        Label result = new Label("Type a character in the text field");
+        tf.addKeyListener(new KeyAdapter() {
+            public void keyTyped(KeyEvent e) {
+                result.setText("keyChar: '" + e.getKeyChar() + "'");
+            }
+        });
+        f.add(tf, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.22.png" alt="Window with a text field containing Hi and a label at the bottom reading keyChar: 'i'" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.23 KeyEvent.VK_*</div>
+                <div class="khmer-line">ថេរ (constant) សម្រាប់ប្រៀបធៀបជាមួយ e.getKeyCode()៖ VK_ENTER, VK_ESCAPE, VK_SPACE និងព្រួញ VK_UP, VK_DOWN, VK_LEFT, VK_RIGHT។ ថេរទាំងអស់ជា int static ក្នុង KeyEvent ដូច្នេះប្រើក្នុង switch case បាន។ ក៏មាន VK_A ដល់ VK_Z, VK_0 ដល់ VK_9, VK_F1 ដល់ VK_F12 ជាដើម។ component ត្រូវមាន focus ទើបទទួល key event។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">KeyEvent.VK_ENTER VK_ESCAPE VK_SPACE VK_UP VK_DOWN VK_LEFT VK_RIGHT</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("KeyEvent.VK_*");
+        int[] pos = {150, 100};
+        Canvas c = new Canvas() {
+            public void paint(Graphics g) {
+                g.setColor(Color.ORANGE);
+                g.fillRect(pos[0], pos[1], 40, 40);
+            }
+        };
+        Label result = new Label("Arrow keys, Space, Enter or Escape");
+        c.addKeyListener(new KeyAdapter() {
+            public void keyPressed(KeyEvent e) {
+                switch (e.getKeyCode()) {
+                    case KeyEvent.VK_UP:     pos[1] -= 10; result.setText("VK_UP"); break;
+                    case KeyEvent.VK_DOWN:   pos[1] += 10; result.setText("VK_DOWN"); break;
+                    case KeyEvent.VK_LEFT:   pos[0] -= 10; result.setText("VK_LEFT"); break;
+                    case KeyEvent.VK_RIGHT:  pos[0] += 10; result.setText("VK_RIGHT"); break;
+                    case KeyEvent.VK_SPACE:  result.setText("VK_SPACE"); break;
+                    case KeyEvent.VK_ENTER:  result.setText("VK_ENTER"); break;
+                    case KeyEvent.VK_ESCAPE: pos[0] = 150; pos[1] = 100;
+                                             result.setText("VK_ESCAPE (reset)"); break;
+                }
+                c.repaint();
+            }
+        });
+        f.add(c, BorderLayout.CENTER);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+        c.requestFocus();
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.23.png" alt="Window with an orange square moved to the right and a label at the bottom reading VK_RIGHT" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.24 e.getActionCommand()</div>
+                <div class="khmer-line">return String ដែលជា "command" នៃ ActionEvent។ លំនាំដើមគឺអត្ថបទរបស់ Button (ឬ MenuItem) ហើយក្នុង TextField គឺអត្ថបទក្នុងប្រអប់។ អាចប្តូរដោយ b.setActionCommand("name") ដែលមានប្រយោជន៍ពេលអត្ថបទ Button ប្តូរតាមភាសា ប៉ុន្តែ command នៅដដែល។ ប្រើសម្រាប់ដឹងថា component ណាបាញ់ event ពេល listener តែមួយប្រើជាមួយ component ច្រើន។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.getActionCommand();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.getActionCommand()");
+        Panel top = new Panel();
+        Button open = new Button("Open");
+        Button save = new Button("Save");
+        save.setActionCommand("save_cmd");
+        Label result = new Label("Click a button");
+        ActionListener al = e -> result.setText("Command: " + e.getActionCommand());
+        open.addActionListener(al);
+        save.addActionListener(al);
+        top.add(open);
+        top.add(save);
+        f.add(top, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.24.png" alt="Window with Open and Save buttons at the top and a label at the bottom reading Command: save_cmd after clicking Save" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
+
+                <div class="subsection-h">22.25 e.consume()</div>
+                <div class="khmer-line">ប្រាប់ថា event នេះត្រូវបានដោះស្រាយរួច ដូច្នេះមិនត្រូវបន្តដំណើរការទៀត។ ក្នុង keyTyped របស់ TextField ការហៅ e.consume() រារាំងតួអក្សរមិនឱ្យបញ្ចូលក្នុងប្រអប់។ ប្រើដើម្បីចម្រាញ់ការបញ្ចូល ឧទាហរណ៍ អនុញ្ញាតតែអក្សរ ឬតែលេខ។ ប្រើបានក្នុង InputEvent (MouseEvent និង KeyEvent)។</div>
+                <div class="code-row">
+                    <span class="code-label syntax">Syntax</span>
+                    <span class="code-inline">e.consume();</span>
+                </div>
+                <div class="example-output-row">
+                    <div class="example-col">
+                        <span class="code-label example">Example</span>
+                        <div class="code-box">import java.awt.*;
+import java.awt.event.*;
+public class Main {
+    public static void main(String[] args) {
+        Frame f = new Frame("e.consume()");
+        TextField tf = new TextField(20);
+        Label result = new Label("Type letters and digits (digits are blocked)");
+        tf.addKeyListener(new KeyAdapter() {
+            public void keyTyped(KeyEvent e) {
+                if (Character.isDigit(e.getKeyChar())) {
+                    e.consume();
+                    result.setText("Digit " + e.getKeyChar() + " consumed");
+                }
+            }
+        });
+        f.add(tf, BorderLayout.NORTH);
+        f.add(result, BorderLayout.SOUTH);
+        f.setSize(400, 300);
+        f.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) { System.exit(0); }
+        });
+        f.setLocationRelativeTo(null);
+        f.setVisible(true);
+    }
+}</div>
+                    </div>
+                    <div class="output-col">
+                        <span class="code-label output">Output</span>
+                        <img src="awt22.25.png" alt="Window with a text field containing abc after typing abc123 and a label at the bottom reading Digit 3 consumed" style="max-width:250px;max-height:200px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(0,0,0,0.4);">
+                    </div>
+                </div>
 
 
 
@@ -119343,10 +119906,7 @@ public class Main {
 
 
 
-
-
-
-
+                <!-- #endregion -->
             </div>  
 
             <div class="page-nav">
